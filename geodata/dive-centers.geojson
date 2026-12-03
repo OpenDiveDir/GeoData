@@ -2612,6 +2612,7 @@
       "type": "Feature",
       "id": "way/97431720",
       "properties": {
+        "addr:city": "Leicester",
         "addr:postcode": "LE9 4DW",
         "building": "yes",
         "name": "Underwaterworld",
@@ -7032,8 +7033,10 @@
         "building": "yes",
         "check_date": "2024-05-11",
         "name": "Underwater Sports",
+        "opening_hours": "Mo-Sa 10:00-18:00",
         "shop": "scuba_diving",
         "source": "King County GIS;data.seattle.gov",
+        "website": "https://www.underwatersports.com/",
         "id": "way/219057835"
       },
       "geometry": {
@@ -12236,7 +12239,7 @@
         "building": "industrial",
         "email": "scuba@poolediving.uk",
         "name": "Poole Diving",
-        "opening_hours": "Mo 09:00 - 15:00; Tu - Sat 09:00 - 17:00; Sun Closed",
+        "opening_hours": "Mo 09:00-15:00; Tu-Sa 09:00-17:00; Su closed",
         "phone": "+44 1202 666118",
         "scuba_diving:air_filling": "yes",
         "scuba_diving:courses": "yes",
@@ -29793,52 +29796,6 @@
     },
     {
       "type": "Feature",
-      "id": "way/849067736",
-      "properties": {
-        "building": "yes",
-        "name": "本栖湖ダイビングサービス",
-        "shop": "scuba_diving",
-        "source": "Bing,2011-1",
-        "id": "way/849067736"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              138.6033855,
-              35.4640417
-            ],
-            [
-              138.6034887,
-              35.4639139
-            ],
-            [
-              138.603555,
-              35.4639494
-            ],
-            [
-              138.6035196,
-              35.4639932
-            ],
-            [
-              138.6035902,
-              35.464031
-            ],
-            [
-              138.6035223,
-              35.464115
-            ],
-            [
-              138.6033855,
-              35.4640417
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "way/851772904",
       "properties": {
         "addr:city": "Puerto Princesa",
@@ -41290,24 +41247,24 @@
         "coordinates": [
           [
             [
-              115.2523237,
-              -8.7055033
+              115.2523277,
+              -8.7055016
             ],
             [
-              115.2523262,
-              -8.7055704
+              115.25233,
+              -8.7055632
             ],
             [
-              115.2523902,
-              -8.7055681
+              115.252394,
+              -8.7055609
             ],
             [
-              115.2523878,
-              -8.705501
+              115.2523918,
+              -8.7054993
             ],
             [
-              115.2523237,
-              -8.7055033
+              115.2523277,
+              -8.7055016
             ]
           ]
         ]
@@ -41610,42 +41567,6 @@
             [
               26.5422213,
               40.603956
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/1550260710",
-      "properties": {
-        "amenity": "dive_centre",
-        "building": "yes",
-        "id": "way/1550260710"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              124.0019318,
-              10.286289
-            ],
-            [
-              124.0019318,
-              10.286388
-            ],
-            [
-              124.0018058,
-              10.286388
-            ],
-            [
-              124.0018058,
-              10.286289
-            ],
-            [
-              124.0019318,
-              10.286289
             ]
           ]
         ]
@@ -49429,15 +49350,19 @@
       "type": "Feature",
       "id": "node/2151133553",
       "properties": {
+        "addr:housenumber": "3",
+        "addr:street": "Merdivenleni Yol Sok.",
+        "fixme": "check location",
         "name": "Dive Marine Shop",
+        "phone": "05428522561",
         "shop": "scuba_diving",
         "id": "node/2151133553"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          33.3208791,
-          35.3410803
+          33.320869,
+          35.34117
         ]
       }
     },
@@ -51276,6 +51201,7 @@
       "id": "node/2507173610",
       "properties": {
         "addr:city": "Tofo",
+        "check_date": "2026-11-30",
         "email": "info@liquiddiveadventures.com",
         "name": "Liquid Dive Adventures",
         "phone": "+258 848 276 026",
@@ -52956,6 +52882,24 @@
         "coordinates": [
           -4.5573206,
           48.0055209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2937587811",
+      "properties": {
+        "amenity": "dive_centre",
+        "name": "Club de plongée allo plongée",
+        "source": "data.gouv.fr:Le ministère des droits des femmes, de la ville, de la jeunesse et des sports - 2014",
+        "sport": "scuba_diving",
+        "id": "node/2937587811"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8460405,
+          47.5471485
         ]
       }
     },
@@ -60834,25 +60778,6 @@
     },
     {
       "type": "Feature",
-      "id": "node/4340856528",
-      "properties": {
-        "addr:housenumber": "3",
-        "addr:street": "Merdivenleni Yol Sok.",
-        "name": "Dive Marine Shop",
-        "phone": "05428522561",
-        "shop": "scuba_diving",
-        "id": "node/4340856528"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          33.320869,
-          35.34117
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "node/4344082223",
       "properties": {
         "name": "Sub-Marine",
@@ -66278,7 +66203,6 @@
         "amenity": "dive_centre",
         "name": "Mare nostrum diving center",
         "opening_hours": "Mo-Su 08:00-21:00",
-        "shop": "scuba_diving",
         "sport": "scuba_diving",
         "id": "node/5002852970"
       },
@@ -68709,13 +68633,14 @@
       "id": "node/5310912644",
       "properties": {
         "addr:city": "Abades",
+        "addr:housenumber": "4",
         "addr:postcode": "38588",
-        "addr:street": "Calle 16 de Mayo",
-        "contact:phone": "+34 922 166132",
+        "addr:street": "Avenida la Marina",
+        "amenity": "dive_centre",
+        "contact:phone": "+34 641 76 49 79",
         "contact:website": "https://tenerifedivingacademy.com/",
         "name": "Tenerife Diving Academy",
         "scuba_diving:education": "yes",
-        "shop": "scuba_diving",
         "id": "node/5310912644"
       },
       "geometry": {
@@ -94788,8 +94713,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          55.4260202,
-          -4.6149487
+          55.4260282,
+          -4.6149794
         ]
       }
     },
@@ -94959,7 +94884,9 @@
       "id": "node/11637790881",
       "properties": {
         "amenity": "dive_centre",
+        "contact:phone": "+201222480460",
         "name": "Orca diveclub",
+        "website": "https://www.orca-diveclubs.com/",
         "id": "node/11637790881"
       },
       "geometry": {
@@ -106297,25 +106224,6 @@
     },
     {
       "type": "Feature",
-      "id": "node/14259544649",
-      "properties": {
-        "check_date": "2026-10-07",
-        "name": "SSI Scuba Schools",
-        "note": "details",
-        "shop": "scuba_diving",
-        "street_vendor": "yes",
-        "id": "node/14259544649"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.0769914,
-          20.6248724
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "node/14262199126",
       "properties": {
         "addr:street": "Calle 8 Norte",
@@ -106546,6 +106454,7 @@
         "check_date": "2026-10-20",
         "contact:email": "mail@thereefdiveshop.com",
         "contact:phone": "+52 984 168 9693",
+        "contact:website": "https://thereefdiveshop.com/",
         "contact:whatsapp": "+52 984 168 9693",
         "description": "centro de buceo PADI: cursos e inmersiones en arrecifes de Playa del Carmen, Cozumel, cenotes y con tiburón toro y tiburón ballena",
         "name": "The Reef Diveshop",
@@ -110311,6 +110220,122 @@
         "coordinates": [
           72.9804581,
           5.5091035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14424179737",
+      "properties": {
+        "amenity": "dive_centre",
+        "contact:facebook": "theapnealab",
+        "contact:instagram": "theapnealab",
+        "contact:website": "https://theapnealab.com/",
+        "contact:whatsapp": "+52 443 368 5106",
+        "description": "Escuela de freediving (apnea) con cursos de certificación AIDA 1 a 3, entrenamiento en piscina y cenotes, coaching y retiros en la Riviera Maya",
+        "league": "AIDA",
+        "name": "The Apnea Lab",
+        "sport": "freediving",
+        "id": "node/14424179737"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.0459364,
+          20.6922158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14424644578",
+      "properties": {
+        "name": "Waterfront Diving Center",
+        "shop": "scuba_diving",
+        "id": "node/14424644578"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.2182061,
+          44.4733136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14435391383",
+      "properties": {
+        "addr:city": "河口湖町",
+        "addr:country": "JP",
+        "addr:district": "南都留郡",
+        "addr:housenumber": "111",
+        "addr:place": "本栖",
+        "addr:postcode": "401-0337",
+        "addr:province": "山梨県",
+        "amenity": "dive_centre",
+        "contact:phone": "+81 555 87 2287",
+        "name": "本栖湖ダイビングサービス",
+        "name:en": "Motosuko Dive Resort",
+        "name:ja": "本栖湖ダイビングサービス",
+        "name:ja-Latn": "Motosuko daibingu sābisu",
+        "shop": "scuba_diving",
+        "website": "https://motosukodiving.com/",
+        "id": "node/14435391383"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.60339,
+          35.4639757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14436021801",
+      "properties": {
+        "amenity": "school",
+        "check_date": "2026-12-01",
+        "shop": "scuba_diving",
+        "id": "node/14436021801"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.7943021,
+          32.6841657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14440353501",
+      "properties": {
+        "amenity": "dive_centre",
+        "name": "Slow Dive - Casa Chihuahua",
+        "id": "node/14440353501"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.838433,
+          18.3687317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14441413755",
+      "properties": {
+        "amenity": "dive_centre",
+        "id": "node/14441413755"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.0017437,
+          10.2868743
         ]
       }
     }
