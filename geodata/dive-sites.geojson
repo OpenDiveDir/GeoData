@@ -26956,6 +26956,9 @@
         "name": "John D. MacArthur Beach State Park",
         "opening_hours": "08:00-sunset",
         "operator": "Florida State Parks",
+        "operator:short": "FSP",
+        "operator:type": "public",
+        "operator:wikidata": "Q5461615",
         "sport": "scuba_diving",
         "website": "https://www.floridastateparks.org/parks-and-trails/john-d-macarthur-beach-state-park",
         "wikidata": "Q6228246",
@@ -38985,6 +38988,296 @@
             [
               1.7906423,
               44.7910759
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/303111742",
+      "properties": {
+        "abandoned": "yes",
+        "landuse": "recreation_ground",
+        "name": "Madison Quarry",
+        "sport": "scuba_diving",
+        "id": "way/303111742"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -86.7278897,
+              34.6769
+            ],
+            [
+              -86.7279591,
+              34.677012
+            ],
+            [
+              -86.7282983,
+              34.6770167
+            ],
+            [
+              -86.7283541,
+              34.6769104
+            ],
+            [
+              -86.7284424,
+              34.6767774
+            ],
+            [
+              -86.7284806,
+              34.6767119
+            ],
+            [
+              -86.7286063,
+              34.6766676
+            ],
+            [
+              -86.7286912,
+              34.6765525
+            ],
+            [
+              -86.7288343,
+              34.676406
+            ],
+            [
+              -86.7289543,
+              34.6764616
+            ],
+            [
+              -86.7291244,
+              34.6765109
+            ],
+            [
+              -86.7293628,
+              34.676473
+            ],
+            [
+              -86.729523,
+              34.6764367
+            ],
+            [
+              -86.7296664,
+              34.6764436
+            ],
+            [
+              -86.7297172,
+              34.6765102
+            ],
+            [
+              -86.7299099,
+              34.6764759
+            ],
+            [
+              -86.7303115,
+              34.6763941
+            ],
+            [
+              -86.7305139,
+              34.6762568
+            ],
+            [
+              -86.7307899,
+              34.6761412
+            ],
+            [
+              -86.7315694,
+              34.6765339
+            ],
+            [
+              -86.7315597,
+              34.6766954
+            ],
+            [
+              -86.7317866,
+              34.6767234
+            ],
+            [
+              -86.7319078,
+              34.6767795
+            ],
+            [
+              -86.7320481,
+              34.6766489
+            ],
+            [
+              -86.7322913,
+              34.6763746
+            ],
+            [
+              -86.73237,
+              34.6760024
+            ],
+            [
+              -86.7322109,
+              34.6758226
+            ],
+            [
+              -86.7323116,
+              34.6757266
+            ],
+            [
+              -86.7325462,
+              34.6756648
+            ],
+            [
+              -86.7328105,
+              34.6756663
+            ],
+            [
+              -86.7328266,
+              34.6751644
+            ],
+            [
+              -86.7328627,
+              34.6751008
+            ],
+            [
+              -86.7328468,
+              34.6747244
+            ],
+            [
+              -86.732731,
+              34.67445
+            ],
+            [
+              -86.7325597,
+              34.674107
+            ],
+            [
+              -86.7320961,
+              34.6742534
+            ],
+            [
+              -86.7302397,
+              34.6748399
+            ],
+            [
+              -86.7297235,
+              34.6750056
+            ],
+            [
+              -86.7293983,
+              34.6750642
+            ],
+            [
+              -86.7290721,
+              34.675056
+            ],
+            [
+              -86.7286998,
+              34.6748975
+            ],
+            [
+              -86.7284197,
+              34.6746307
+            ],
+            [
+              -86.7281671,
+              34.6743165
+            ],
+            [
+              -86.7279576,
+              34.6740733
+            ],
+            [
+              -86.7277,
+              34.6740113
+            ],
+            [
+              -86.7276248,
+              34.6741479
+            ],
+            [
+              -86.7275416,
+              34.6742361
+            ],
+            [
+              -86.7273981,
+              34.6742118
+            ],
+            [
+              -86.7273074,
+              34.6744761
+            ],
+            [
+              -86.7272781,
+              34.6745614
+            ],
+            [
+              -86.7272009,
+              34.6747085
+            ],
+            [
+              -86.7273082,
+              34.6749179
+            ],
+            [
+              -86.7273619,
+              34.675092
+            ],
+            [
+              -86.72715,
+              34.6751559
+            ],
+            [
+              -86.7271197,
+              34.6755923
+            ],
+            [
+              -86.7271138,
+              34.6756776
+            ],
+            [
+              -86.7270071,
+              34.675848
+            ],
+            [
+              -86.7270477,
+              34.6761449
+            ],
+            [
+              -86.7270676,
+              34.676302
+            ],
+            [
+              -86.7271492,
+              34.676449
+            ],
+            [
+              -86.727223,
+              34.6765352
+            ],
+            [
+              -86.727352,
+              34.6766239
+            ],
+            [
+              -86.7275053,
+              34.6766799
+            ],
+            [
+              -86.7276147,
+              34.6766751
+            ],
+            [
+              -86.727701,
+              34.6766884
+            ],
+            [
+              -86.7277935,
+              34.6767277
+            ],
+            [
+              -86.7278739,
+              34.676786
+            ],
+            [
+              -86.7278897,
+              34.6769
             ]
           ]
         ]
@@ -58651,293 +58944,6 @@
           [
             55.6858876,
             -4.2897505
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/303111742",
-      "properties": {
-        "abandoned": "yes",
-        "name": "Madison Quarry",
-        "sport": "scuba_diving",
-        "id": "way/303111742"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -86.7278897,
-            34.6769
-          ],
-          [
-            -86.7279591,
-            34.677012
-          ],
-          [
-            -86.7282983,
-            34.6770167
-          ],
-          [
-            -86.7283541,
-            34.6769104
-          ],
-          [
-            -86.7284424,
-            34.6767774
-          ],
-          [
-            -86.7284806,
-            34.6767119
-          ],
-          [
-            -86.7286063,
-            34.6766676
-          ],
-          [
-            -86.7286912,
-            34.6765525
-          ],
-          [
-            -86.7288343,
-            34.676406
-          ],
-          [
-            -86.7289543,
-            34.6764616
-          ],
-          [
-            -86.7291244,
-            34.6765109
-          ],
-          [
-            -86.7293628,
-            34.676473
-          ],
-          [
-            -86.729523,
-            34.6764367
-          ],
-          [
-            -86.7296664,
-            34.6764436
-          ],
-          [
-            -86.7297172,
-            34.6765102
-          ],
-          [
-            -86.7299099,
-            34.6764759
-          ],
-          [
-            -86.7303115,
-            34.6763941
-          ],
-          [
-            -86.7305139,
-            34.6762568
-          ],
-          [
-            -86.7307899,
-            34.6761412
-          ],
-          [
-            -86.7315694,
-            34.6765339
-          ],
-          [
-            -86.7315597,
-            34.6766954
-          ],
-          [
-            -86.7317866,
-            34.6767234
-          ],
-          [
-            -86.7319078,
-            34.6767795
-          ],
-          [
-            -86.7320481,
-            34.6766489
-          ],
-          [
-            -86.7322913,
-            34.6763746
-          ],
-          [
-            -86.73237,
-            34.6760024
-          ],
-          [
-            -86.7322109,
-            34.6758226
-          ],
-          [
-            -86.7323116,
-            34.6757266
-          ],
-          [
-            -86.7325462,
-            34.6756648
-          ],
-          [
-            -86.7328105,
-            34.6756663
-          ],
-          [
-            -86.7328266,
-            34.6751644
-          ],
-          [
-            -86.7328627,
-            34.6751008
-          ],
-          [
-            -86.7328468,
-            34.6747244
-          ],
-          [
-            -86.732731,
-            34.67445
-          ],
-          [
-            -86.7325597,
-            34.674107
-          ],
-          [
-            -86.7320961,
-            34.6742534
-          ],
-          [
-            -86.7302397,
-            34.6748399
-          ],
-          [
-            -86.7297235,
-            34.6750056
-          ],
-          [
-            -86.7293983,
-            34.6750642
-          ],
-          [
-            -86.7290721,
-            34.675056
-          ],
-          [
-            -86.7286998,
-            34.6748975
-          ],
-          [
-            -86.7284197,
-            34.6746307
-          ],
-          [
-            -86.7281671,
-            34.6743165
-          ],
-          [
-            -86.7279576,
-            34.6740733
-          ],
-          [
-            -86.7277,
-            34.6740113
-          ],
-          [
-            -86.7276248,
-            34.6741479
-          ],
-          [
-            -86.7275416,
-            34.6742361
-          ],
-          [
-            -86.7273981,
-            34.6742118
-          ],
-          [
-            -86.7273074,
-            34.6744761
-          ],
-          [
-            -86.7272781,
-            34.6745614
-          ],
-          [
-            -86.7272009,
-            34.6747085
-          ],
-          [
-            -86.7273082,
-            34.6749179
-          ],
-          [
-            -86.7273619,
-            34.675092
-          ],
-          [
-            -86.72715,
-            34.6751559
-          ],
-          [
-            -86.7271197,
-            34.6755923
-          ],
-          [
-            -86.7271138,
-            34.6756776
-          ],
-          [
-            -86.7270071,
-            34.675848
-          ],
-          [
-            -86.7270477,
-            34.6761449
-          ],
-          [
-            -86.7270676,
-            34.676302
-          ],
-          [
-            -86.7271492,
-            34.676449
-          ],
-          [
-            -86.727223,
-            34.6765352
-          ],
-          [
-            -86.727352,
-            34.6766239
-          ],
-          [
-            -86.7275053,
-            34.6766799
-          ],
-          [
-            -86.7276147,
-            34.6766751
-          ],
-          [
-            -86.727701,
-            34.6766884
-          ],
-          [
-            -86.7277935,
-            34.6767277
-          ],
-          [
-            -86.7278739,
-            34.676786
-          ],
-          [
-            -86.7278897,
-            34.6769
           ]
         ]
       }
@@ -91180,15 +91186,17 @@
       "type": "Feature",
       "id": "node/838074810",
       "properties": {
+        "note": "De duikersvereniging Stichting Fun2DiveTeam heeft een gebruikersovereenkomst om in de plas te mogen duiken, maar deze wordt opgeheven. Momenteel geldt een duikverbod vanwege de zandwinning.",
         "scuba_diving:name": "Rutbekerveld",
+        "source": "https://lokaleregelgeving.overheid.nl/CVDR675532/1",
         "sport": "scuba_diving",
         "id": "node/838074810"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.79453,
-          52.1805
+          6.7941576,
+          52.18028
         ]
       }
     },
@@ -99807,23 +99815,6 @@
     },
     {
       "type": "Feature",
-      "id": "node/2937587811",
-      "properties": {
-        "name": "Club de plongée allo plongée",
-        "source": "data.gouv.fr:Le ministère des droits des femmes, de la ville, de la jeunesse et des sports - 2014",
-        "sport": "scuba_diving",
-        "id": "node/2937587811"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.84592,
-          47.54714
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "node/2937587812",
       "properties": {
         "name": "Club subaquatique",
@@ -101427,10 +101418,14 @@
       "id": "node/3338691785",
       "properties": {
         "addr:street": "Lowe Street",
+        "check_date": "2026-12-02",
         "name": "Gordons Bay Underwater Trip Start",
         "note": "chain along seafloor as route to follow",
         "note2": "No physical tag for this sport tag, because there is a physical sign that this is a scuba/snorkle spot",
-        "scuba_diving:entry": "stone",
+        "scuba_diving:bottom_type": "sand;stones;rocky",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "14",
         "sport": "scuba_diving",
         "tourism": "attraction",
         "id": "node/3338691785"
@@ -121605,6 +121600,32 @@
     },
     {
       "type": "Feature",
+      "id": "node/9403922707",
+      "properties": {
+        "access": "permit",
+        "check_date": "2026-12-02",
+        "description": "Public can view cave entrance, divers require licence and permit",
+        "fee": "no",
+        "name": "Pines Cave",
+        "natural": "cave_entrance",
+        "scuba_diving:bottom_type": "stones;rocky",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "steps",
+        "scuba_diving:type": "cave",
+        "sinkhole": "pit",
+        "sport": "scuba_diving",
+        "id": "node/9403922707"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.546277,
+          -37.7552035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "node/9412190379",
       "properties": {
         "name": "ผาป่ะหล่อง",
@@ -134854,6 +134875,122 @@
         "coordinates": [
           -16.4236964,
           28.1949574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14433990195",
+      "properties": {
+        "name": "チンアナゴ",
+        "name:ja-Latn": "Chin-anago",
+        "place": "locality",
+        "scuba_diving:divespot": "yes",
+        "species": "Heteroconger hassi",
+        "sport": "scuba_diving",
+        "id": "node/14433990195"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.8836167,
+          26.6304845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14441488498",
+      "properties": {
+        "historic": "wreck",
+        "name": "SS Annie M Miller wreck",
+        "scuba_diving:bottom_type": "sand",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "44",
+        "scuba_diving:type": "wreck",
+        "sport": "scuba_diving",
+        "wreck:date_sunk": "1929",
+        "wreck:type": "ship",
+        "id": "node/14441488498"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2975561,
+          -33.8680281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14441491079",
+      "properties": {
+        "name": "Liv's Crack",
+        "natural": "reef",
+        "reef": "rock",
+        "scuba_diving:bottom_type": "sand;stones;rocky",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "17",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14441491079"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159.0531861,
+          -31.5433019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14441496320",
+      "properties": {
+        "access": "permit",
+        "description": "Must be CDAA certified to dive here",
+        "fee": "no",
+        "name": "Gouldens sinkhole",
+        "natural": "cave_entrance",
+        "scuba_diving:bottom_type": "mud",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "ladder",
+        "scuba_diving:maxdepth": "17",
+        "scuba_diving:type": "cavern",
+        "sport": "scuba_diving",
+        "id": "node/14441496320"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.6827882,
+          -37.9464713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14441620211",
+      "properties": {
+        "historic": "wreck",
+        "name": "SS Undola",
+        "scuba_diving:bottom_type": "sand",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "45",
+        "scuba_diving:type": "wreck",
+        "sport": "scuba_diving",
+        "wreck:date_sunk": "1918",
+        "wreck:type": "ship",
+        "id": "node/14441620211"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.09326,
+          -34.17936
         ]
       }
     }
