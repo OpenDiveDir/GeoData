@@ -2,6 +2,7 @@ name: refresh_openstreetmap
 run-name: Refresh OpenStreetMap Data
 
 on:
+  workflow_dispatch:
   push:
   schedule:
     - cron: "17 2 * * *"

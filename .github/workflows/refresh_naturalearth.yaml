@@ -2,6 +2,7 @@ name: refresh_naturalearth
 run-name: Refresh Natural Earth Data
 
 on:
+  workflow_dispatch:
   release:
     types: [published]
 
