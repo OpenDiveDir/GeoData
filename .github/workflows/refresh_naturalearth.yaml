@@ -1,0 +1,193 @@
+name: refresh_naturalearth
+run-name: Refresh Natural Earth Data
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        url:
+          - https://naciscdn.org/naturalearth/10m/physical/ne_10m_land.zip
+          - https://naciscdn.org/naturalearth/10m/physical/ne_10m_lakes.zip
+          - https://naciscdn.org/naturalearth/10m/physical/ne_10m_minor_islands.zip
+          - https://naciscdn.org/naturalearth/10m/physical/ne_10m_reefs.zip
+          - https://naciscdn.org/naturalearth/10m/physical/ne_10m_bathymetry_L_0.zip
+          - https://naciscdn.org/naturalearth/50m/physical/ne_50m_land.zip
+          - https://naciscdn.org/naturalearth/50m/physical/ne_50m_lakes.zip
+          - https://naciscdn.org/naturalearth/110m/physical/ne_110m_land.zip
+          - https://naciscdn.org/naturalearth/110m/physical/ne_110m_lakes.zip
+
+    steps:
+      - name: Configure runner
+        run: |
+          sudo DEBIAN_FRONTEND=noninteractive apt-get update
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install --no-install-recommends -y ca-certificates gdal-bin unzip wget
+
+      - name: Configure env-vars
+        run: |
+          NATURAL_EARTH_URL=${{ matrix.url }}
+          NATURAL_EARTH_FILENAME=$(basename "${{ matrix.url }}")
+          NATURAL_EARTH_GEOJSON_FILENAME=${NATURAL_EARTH_FILENAME%.zip}.geojson
+          echo "NATURAL_EARTH_URL=$NATURAL_EARTH_URL" >> $GITHUB_ENV
+          echo "NATURAL_EARTH_FILENAME=$NATURAL_EARTH_FILENAME" >> $GITHUB_ENV
+          echo "NATURAL_EARTH_GEOJSON_FILENAME=$NATURAL_EARTH_GEOJSON_FILENAME" >> $GITHUB_ENV
+
+      - name: Download Natural Earth data
+        run: wget -q "$NATURAL_EARTH_URL" -O "/tmp/$NATURAL_EARTH_FILENAME"
+
+      - name: Extract Natural Earth data
+        run: unzip -o "/tmp/$NATURAL_EARTH_FILENAME" -d "/tmp/naturalearth"
+
+      - name: Convert shapefile to compact GeoJSON
+        run: |
+          SHAPEFILE=$(find /tmp/naturalearth -name "*.shp" | head -n 1)
+          ogr2ogr -f GeoJSON "/tmp/naturalearth/$NATURAL_EARTH_GEOJSON_FILENAME" "$SHAPEFILE"
+
+      # Tag: v7.0.2
+      # SHA: cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      - name: Create artifact for Natural Earth data
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: naturalearth.${{ env.NATURAL_EARTH_GEOJSON_FILENAME }}
+          path: /tmp/naturalearth/${{ env.NATURAL_EARTH_GEOJSON_FILENAME }}
+          archive: false
+
+  collate:
+    runs-on: ubuntu-latest
+
+    if: ${{ always() }}
+    needs: prepare
+
+    outputs:
+      geojson_sources: ${{ steps.define-artifact-list.outputs.geojson_sources }}
+
+    steps:
+      # Tag: v8.0.2
+      # SHA: 9000827ccba6bdab643e8b6fd33ac0654aef8333
+      - name: Download Natural Earth geojson artifact
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          path: /tmp/naturalearth
+          merge-multiple: true
+
+      - name: List downloaded artifacts
+        id: define-artifact-list
+        run: |
+          echo "geojson_sources=$(tree /tmp/naturalearth -J --filesfirst -L 1 --noreport | jq -c '.[0].contents | map(.name)')" >> $GITHUB_OUTPUT
+
+  convert:
+    runs-on: ubuntu-latest
+
+    if: ${{ always() }}
+    needs: collate
+
+    strategy:
+      fail-fast: false
+      matrix:
+        geojson_source: ${{fromJSON(needs.collate.outputs.geojson_sources)}}
+        target_format:
+          - geojsonl
+          - fgb
+          - mbtiles
+
+    steps:
+      - name: Configure runner
+        run: |
+          sudo DEBIAN_FRONTEND=noninteractive apt-get update
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install --no-install-recommends -y gdal-bin
+
+      # Tag: v8.0.2
+      # SHA: 9000827ccba6bdab643e8b6fd33ac0654aef8333
+      - name: Download Natural Earth geojson artifact
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          path: /tmp/naturalearth
+          merge-multiple: true
+
+      - name: Configure env-vars
+        run: |
+          GDAL_SOURCEFILE="/tmp/naturalearth/${{ matrix.geojson_source }}"
+          GDAL_OUTPUT_FILE="${GDAL_SOURCEFILE%.*}.${{ matrix.target_format }}"
+          echo "GDAL_SOURCEFILE=$GDAL_SOURCEFILE" >> $GITHUB_ENV
+          echo "GDAL_OUTPUT_FILE=$GDAL_OUTPUT_FILE" >> $GITHUB_ENV
+
+      - name: Convert GeoJSON to ${{ matrix.target_format }}
+        run: |
+          case "${{ matrix.target_format }}" in
+            geojsonl)
+              ogr2ogr -f GeoJSONSeq "$GDAL_OUTPUT_FILE" "$GDAL_SOURCEFILE"
+              ;;
+            fgb)
+              ogr2ogr -f "FlatGeobuf" "$GDAL_OUTPUT_FILE" "$GDAL_SOURCEFILE"
+              ;;
+            mbtiles)
+              ogr2ogr -f "MBTiles" "$GDAL_OUTPUT_FILE" "$GDAL_SOURCEFILE"
+              ;;
+            *)
+              echo "Unsupported target format: ${{ matrix.target_format }}"
+              exit 1
+              ;;
+          esac
+
+      - name: List converted files
+        run: |
+          echo "Converted files:"
+          find /tmp/naturalearth
+
+      # Tag: v7.0.2
+      # SHA: cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      - name: Create artifact for Natural Earth data
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: naturalearth.${{ env.GDAL_OUTPUT_FILE }}
+          path: ${{ env.GDAL_OUTPUT_FILE }}
+          archive: false
+
+  commit:
+    runs-on: ubuntu-latest
+
+    if: ${{ always() }}
+    needs: convert
+
+    permissions:
+      contents: write
+
+    steps:
+      # Tag: v7.0.1
+      # SHA: 3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Ensure geodata directory exists
+        run: test -d ${GITHUB_WORKSPACE}/geodata/naturalearth || mkdir -p ${GITHUB_WORKSPACE}/geodata/naturalearth
+
+      # Tag: v8.0.2
+      # SHA: 9000827ccba6bdab643e8b6fd33ac0654aef8333
+      - name: Download Natural Earth geojson artifact
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          path: ${{ github.workspace }}/geodata/naturalearth
+          merge-multiple: true
+
+      - name: List downloaded artifacts
+        run: |
+          echo "Downloaded artifacts:"
+          find ${GITHUB_WORKSPACE} || true
+
+      # Tag: v10
+      # SHA: 290ea2c423ad77ca9c62ae0f5b224379612c0321
+      - name: Commit change
+        uses: EndBug/add-and-commit@290ea2c423ad77ca9c62ae0f5b224379612c0321
+        with:
+          fetch: true
+          add: geodata/naturalearth/*
+          author_name: "ODD update bot"
+          author_email: bot@open-dive-directory.org
+          message: "Automated update to Natural Earth data"
+          pull: '--rebase --autostash'

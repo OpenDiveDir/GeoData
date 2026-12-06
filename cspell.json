@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json",
+  "version": "0.2",
+  "words": [
+    "autostash",
+    "esac",
+    "filesfirst",
+    "GDAL",
+    "Geobuf",
+    "Geodata",
+    "geojsonl",
+    "getquery",
+    "guibranco",
+    "mbtiles",
+    "NACIS",
+    "naturalearth",
+    "noninteractive",
+    "noreport",
+    "openstreetmap",
+    "overpassql",
+    "pmtiles",
+    "shapefile"
+  ]
+}
