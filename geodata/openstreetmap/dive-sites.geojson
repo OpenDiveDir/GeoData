@@ -3260,6 +3260,94 @@
     },
     {
       "type": "Feature",
+      "id": "way/5873936",
+      "properties": {
+        "access": "yes",
+        "fee": "no",
+        "natural": "beach",
+        "source": "yahoo",
+        "sport": "scuba_diving",
+        "surface": "sand",
+        "id": "way/5873936"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              150.693573,
+              -35.0998853
+            ],
+            [
+              150.6937152,
+              -35.0998264
+            ],
+            [
+              150.6935516,
+              -35.0997398
+            ],
+            [
+              150.6934733,
+              -35.0997033
+            ],
+            [
+              150.6931042,
+              -35.1001647
+            ],
+            [
+              150.6930683,
+              -35.1003072
+            ],
+            [
+              150.6930476,
+              -35.1005567
+            ],
+            [
+              150.6930965,
+              -35.1007859
+            ],
+            [
+              150.6932402,
+              -35.1009904
+            ],
+            [
+              150.6933709,
+              -35.1010033
+            ],
+            [
+              150.6934718,
+              -35.1011253
+            ],
+            [
+              150.6935343,
+              -35.1017646
+            ],
+            [
+              150.6936878,
+              -35.1018611
+            ],
+            [
+              150.6936699,
+              -35.100975
+            ],
+            [
+              150.6934524,
+              -35.1006124
+            ],
+            [
+              150.6934282,
+              -35.1001531
+            ],
+            [
+              150.693573,
+              -35.0998853
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "way/7983857",
       "properties": {
         "name": "Handorfer See",
@@ -22686,6 +22774,103 @@
             [
               13.4429257,
               53.7142927
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/96196597",
+      "properties": {
+        "access": "permit",
+        "communication:amateur_radio:pota": "AU-11254",
+        "fee": "no",
+        "intermittent": "no",
+        "name": "Little Blue Lake",
+        "natural": "water",
+        "operator": "District Council Of Grant, and the CDAA",
+        "sinkhole": "pit",
+        "sport": "scuba_diving",
+        "water": "sinkhole",
+        "wikidata": "Q21954214",
+        "id": "way/96196597"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              140.6798648,
+              -37.9279825
+            ],
+            [
+              140.6799279,
+              -37.9279358
+            ],
+            [
+              140.6799662,
+              -37.9279074
+            ],
+            [
+              140.680052,
+              -37.9278406
+            ],
+            [
+              140.6800693,
+              -37.9277033
+            ],
+            [
+              140.6799656,
+              -37.9276268
+            ],
+            [
+              140.6799077,
+              -37.9275203
+            ],
+            [
+              140.6797532,
+              -37.9274636
+            ],
+            [
+              140.6795462,
+              -37.9274883
+            ],
+            [
+              140.6794385,
+              -37.9275406
+            ],
+            [
+              140.6793149,
+              -37.9276646
+            ],
+            [
+              140.6793248,
+              -37.9277825
+            ],
+            [
+              140.6793887,
+              -37.9279188
+            ],
+            [
+              140.6794591,
+              -37.9279465
+            ],
+            [
+              140.6795278,
+              -37.9279343
+            ],
+            [
+              140.6795616,
+              -37.9279852
+            ],
+            [
+              140.6797031,
+              -37.9280123
+            ],
+            [
+              140.6798648,
+              -37.9279825
             ]
           ]
         ]
@@ -59263,6 +59448,143 @@
     },
     {
       "type": "Feature",
+      "id": "way/614747238",
+      "properties": {
+        "description": "Chain along the seabed linking numbered drums, for divers to follow",
+        "name": "Gordons Bay Underwater Nature Trail",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "14",
+        "sport": "scuba_diving",
+        "id": "way/614747238"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            151.2645002,
+            -33.915659
+          ],
+          [
+            151.2640233,
+            -33.9158935
+          ],
+          [
+            151.2641349,
+            -33.9160248
+          ],
+          [
+            151.2641236,
+            -33.9161396
+          ],
+          [
+            151.2640342,
+            -33.9161509
+          ],
+          [
+            151.263621,
+            -33.9160029
+          ],
+          [
+            151.2635822,
+            -33.9160434
+          ],
+          [
+            151.2637607,
+            -33.9162624
+          ],
+          [
+            151.2637238,
+            -33.916414
+          ],
+          [
+            151.2636893,
+            -33.9165585
+          ],
+          [
+            151.2639362,
+            -33.9167418
+          ],
+          [
+            151.2639924,
+            -33.9167838
+          ],
+          [
+            151.2640031,
+            -33.9168578
+          ],
+          [
+            151.2640266,
+            -33.9169127
+          ],
+          [
+            151.2641818,
+            -33.9170631
+          ],
+          [
+            151.2644275,
+            -33.9172043
+          ],
+          [
+            151.2646371,
+            -33.9171051
+          ],
+          [
+            151.2647825,
+            -33.9170448
+          ],
+          [
+            151.2648681,
+            -33.9168503
+          ],
+          [
+            151.2648237,
+            -33.9167503
+          ],
+          [
+            151.2647816,
+            -33.9166999
+          ],
+          [
+            151.2646808,
+            -33.9166001
+          ],
+          [
+            151.2645621,
+            -33.9164952
+          ],
+          [
+            151.2644489,
+            -33.9164523
+          ],
+          [
+            151.26441,
+            -33.9163724
+          ],
+          [
+            151.2643319,
+            -33.9163422
+          ],
+          [
+            151.2643247,
+            -33.9162161
+          ],
+          [
+            151.2642766,
+            -33.9160756
+          ],
+          [
+            151.2642582,
+            -33.9158732
+          ],
+          [
+            151.2640233,
+            -33.9158935
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "way/679477256",
       "properties": {
         "scuba_diving:current": "2",
@@ -61962,8 +62284,14 @@
       "type": "Feature",
       "id": "node/286279302",
       "properties": {
+        "check_date": "2026-12-08",
         "mooring": "yes",
         "name": "Troppo's",
+        "scuba_diving:bottom_type": "sand;coral",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "19.1",
+        "scuba_diving:type": "reef",
         "sport": "scuba_diving",
         "id": "node/286279302"
       },
@@ -75503,6 +75831,7 @@
       "properties": {
         "name": "Plage d'Hermance",
         "scuba_diving:divespot": "yes",
+        "scuba_diving:maxdepth": "50",
         "source": "www.dive-links.com",
         "sport": "scuba_diving",
         "website": "http://www.dive-links.com/tauchplatz.php?id=2353",
@@ -75511,8 +75840,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.24091,
-          46.30359
+          6.2405602,
+          46.3034651
         ]
       }
     },
@@ -75755,11 +76084,12 @@
       "type": "Feature",
       "id": "node/663869974",
       "properties": {
-        "name": "Lac Léman-Point du Suchet",
+        "ele": "372",
+        "name": "St Prex - Falaise",
         "scuba_diving:divespot": "yes",
-        "source": "www.dive-links.com",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "34",
         "sport": "scuba_diving",
-        "website": "http://www.dive-links.com/tauchplatz.php?id=2354",
         "id": "node/663869974"
       },
       "geometry": {
@@ -92870,6 +93200,35 @@
     },
     {
       "type": "Feature",
+      "id": "node/1114988922",
+      "properties": {
+        "access": "permit",
+        "check_date": "2026-12-08",
+        "description": "You need to be certified through the CDAA",
+        "fee": "no",
+        "name": "Allendale East Sinkhole",
+        "natural": "cave_entrance",
+        "reservation": "required",
+        "scuba_diving:bottom_type": "mud;stones",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:type": "cave",
+        "sinkhole": "pit",
+        "sport": "scuba_diving",
+        "tourism": "viewpoint",
+        "website": "https://cavedivers.rezdy.com/",
+        "id": "node/1114988922"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.7085511,
+          -38.0051994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "node/1116080308",
       "properties": {
         "name": "Møkkalassa",
@@ -94267,6 +94626,50 @@
         "coordinates": [
           6.8663848,
           50.8393222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1660078071",
+      "properties": {
+        "check_date": "2026-05-03",
+        "description": "Careful of the seagrass at about 1m depth as you head in.",
+        "name": "Clifton Gardens (outside the net)",
+        "scuba_diving:bottom_type": "sand",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "12",
+        "sport": "scuba_diving",
+        "waterway": "access_point",
+        "id": "node/1660078071"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.25301,
+          -33.839126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1660078076",
+      "properties": {
+        "check_date": "2026-05-03",
+        "name": "Clifton Gardens (inside the net)",
+        "scuba_diving:bottom_type": "sand",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "shore",
+        "sport": "scuba_diving",
+        "waterway": "access_point",
+        "id": "node/1660078076"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.252939,
+          -33.839187
         ]
       }
     },
@@ -101407,13 +101810,14 @@
         "scuba_diving:maxdepth": "14",
         "sport": "scuba_diving",
         "tourism": "attraction",
+        "waterway": "access_point",
         "id": "node/3338691785"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          151.2648117,
-          -33.915797
+          151.2646227,
+          -33.9156155
         ]
       }
     },
@@ -124476,6 +124880,27 @@
     },
     {
       "type": "Feature",
+      "id": "node/10907604601",
+      "properties": {
+        "leisure": "slipway",
+        "name": "Malabar Boat Ramp",
+        "scuba_diving:bottom_type": "sand;stones",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "5",
+        "sport": "scuba_diving",
+        "id": "node/10907604601"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2555906,
+          -33.9648275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "node/10908622669",
       "properties": {
         "addr:housenumber": "121/123",
@@ -134882,9 +135307,9 @@
       "id": "node/14441488498",
       "properties": {
         "historic": "wreck",
-        "name": "SS Annie M Miller wreck",
+        "name": "SS Annie M Miller",
         "scuba_diving:bottom_type": "sand",
-        "scuba_diving:divespot": "attraction",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "44",
         "scuba_diving:type": "wreck",
@@ -134906,10 +135331,8 @@
       "id": "node/14441491079",
       "properties": {
         "name": "Liv's Crack",
-        "natural": "reef",
-        "reef": "rock",
         "scuba_diving:bottom_type": "sand;stones;rocky",
-        "scuba_diving:divespot": "attraction",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "17",
         "scuba_diving:type": "reef",
@@ -134956,7 +135379,7 @@
         "historic": "wreck",
         "name": "SS Undola",
         "scuba_diving:bottom_type": "sand",
-        "scuba_diving:divespot": "attraction",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "45",
         "scuba_diving:type": "wreck",
@@ -134988,6 +135411,1406 @@
         "coordinates": [
           1.3025343,
           44.541171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14458393441",
+      "properties": {
+        "ele": "372",
+        "name": "Les Quais",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:maxdepth": "10",
+        "sport": "scuba_diving",
+        "id": "node/14458393441"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.842439,
+          46.4585076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14459696683",
+      "properties": {
+        "ele": "372",
+        "name": "Locum",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "80",
+        "sport": "scuba_diving",
+        "id": "node/14459696683"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7571289,
+          46.4028005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14459696684",
+      "properties": {
+        "ele": "372",
+        "name": "Tour-de-Peilz - Falaises",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "70",
+        "sport": "scuba_diving",
+        "id": "node/14459696684"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8539595,
+          46.4531463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14459698748",
+      "properties": {
+        "ele": "372",
+        "name": "Morges plage",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "20",
+        "sport": "scuba_diving",
+        "id": "node/14459698748"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4936053,
+          46.5035028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14459698749",
+      "properties": {
+        "ele": "372",
+        "name": "La Place d'Armes",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "24",
+        "sport": "scuba_diving",
+        "id": "node/14459698749"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4614006,
+          46.480507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14459698750",
+      "properties": {
+        "ele": "372",
+        "name": "Tougues",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "40",
+        "sport": "scuba_diving",
+        "id": "node/14459698750"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.2558898,
+          46.3236483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14459698751",
+      "properties": {
+        "ele": "372",
+        "name": "Hirondelle",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "62",
+        "sport": "scuba_diving",
+        "id": "node/14459698751"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8610159,
+          46.4454137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216901",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "25",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "3",
+        "sport": "scuba_diving",
+        "id": "node/14462216901"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2642582,
+          -33.9158732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216902",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "24",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "3",
+        "sport": "scuba_diving",
+        "id": "node/14462216902"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2642766,
+          -33.9160756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216905",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "23",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "8",
+        "sport": "scuba_diving",
+        "id": "node/14462216905"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.26441,
+          -33.9163724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216906",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "22",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "8",
+        "sport": "scuba_diving",
+        "id": "node/14462216906"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2644489,
+          -33.9164523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216907",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "21",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "9",
+        "sport": "scuba_diving",
+        "id": "node/14462216907"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2645621,
+          -33.9164952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216908",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "20",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "9",
+        "sport": "scuba_diving",
+        "id": "node/14462216908"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2646808,
+          -33.9166001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216909",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "19",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "10",
+        "sport": "scuba_diving",
+        "id": "node/14462216909"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2647816,
+          -33.9166999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216910",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "18",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "10",
+        "sport": "scuba_diving",
+        "id": "node/14462216910"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2648237,
+          -33.9167503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216911",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "17",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "12",
+        "sport": "scuba_diving",
+        "id": "node/14462216911"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2648681,
+          -33.9168503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216912",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "16",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "14",
+        "sport": "scuba_diving",
+        "id": "node/14462216912"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2647825,
+          -33.9170448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216913",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "15",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "11",
+        "sport": "scuba_diving",
+        "id": "node/14462216913"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2646371,
+          -33.9171051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216914",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "14",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "7",
+        "sport": "scuba_diving",
+        "id": "node/14462216914"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2644275,
+          -33.9172043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216915",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "13",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "7",
+        "sport": "scuba_diving",
+        "id": "node/14462216915"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2641818,
+          -33.9170631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216916",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "12",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "7",
+        "sport": "scuba_diving",
+        "id": "node/14462216916"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2640266,
+          -33.9169127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216917",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "11",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "7",
+        "sport": "scuba_diving",
+        "id": "node/14462216917"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2640031,
+          -33.9168578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216919",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "10",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "7",
+        "sport": "scuba_diving",
+        "id": "node/14462216919"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2639362,
+          -33.9167418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216920",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "9",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "6",
+        "sport": "scuba_diving",
+        "id": "node/14462216920"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2636893,
+          -33.9165585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216921",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "8",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "6",
+        "sport": "scuba_diving",
+        "id": "node/14462216921"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2637238,
+          -33.916414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216922",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "7",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "9",
+        "sport": "scuba_diving",
+        "id": "node/14462216922"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2637607,
+          -33.9162624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216924",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "6",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "9",
+        "sport": "scuba_diving",
+        "id": "node/14462216924"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.263621,
+          -33.9160029
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216926",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "5",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "8",
+        "sport": "scuba_diving",
+        "id": "node/14462216926"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2641236,
+          -33.9161396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216927",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "4",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "6",
+        "sport": "scuba_diving",
+        "id": "node/14462216927"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2641349,
+          -33.9160248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216928",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "3",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "4",
+        "sport": "scuba_diving",
+        "id": "node/14462216928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2640233,
+          -33.9158935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462216929",
+      "properties": {
+        "description": "Numbered drum on the underwater trail",
+        "ref": "1",
+        "scuba_diving:divespot": "attraction",
+        "scuba_diving:maxdepth": "1",
+        "sport": "scuba_diving",
+        "id": "node/14462216929"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2645002,
+          -33.915659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462554923",
+      "properties": {
+        "name": "Blue lagoon",
+        "scuba_diving:bottom_type": "sand;coral",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462554923"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.006589,
+          -16.531317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462559858",
+      "properties": {
+        "name": "Blair Athol Mine",
+        "scuba_diving:bottom_type": "mud",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:type": "mine",
+        "sport": "scuba_diving",
+        "id": "node/14462559858"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.274057,
+          -33.590733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462562546",
+      "properties": {
+        "name": "Cheese bommie",
+        "scuba_diving:bottom_type": "sand;coral",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "19.5",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462562546"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.001389,
+          -16.531306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462563378",
+      "properties": {
+        "historic": "wreck",
+        "name": "Barge 21",
+        "scuba_diving:bottom_type": "sand",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "58",
+        "scuba_diving:type": "wreck",
+        "sport": "scuba_diving",
+        "wreck:type": "barge",
+        "id": "node/14462563378"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.3424,
+          -33.81655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462565232",
+      "properties": {
+        "name": "Blue Fish Point",
+        "scuba_diving:bottom_type": "sand;stones",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "24.7",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462565232"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.30608,
+          -33.806422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462572332",
+      "properties": {
+        "historic": "wreck",
+        "name": "SS Tuggerah",
+        "scuba_diving:bottom_type": "sand",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "46.9",
+        "scuba_diving:type": "wreck",
+        "sport": "scuba_diving",
+        "wreck:date_sunk": "1919",
+        "wreck:type": "ship",
+        "id": "node/14462572332"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.15245,
+          -34.13699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462580039",
+      "properties": {
+        "name": "Coral garden",
+        "scuba_diving:bottom_type": "sand;coral",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "15",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462580039"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.9904264,
+          -16.4645256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462580053",
+      "properties": {
+        "access": "permit",
+        "fee": "no",
+        "name": "Little Blue Lake",
+        "scuba_diving:bottom_type": "mud",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "pier;ladder",
+        "scuba_diving:maxdepth": "34.2",
+        "sport": "scuba_diving",
+        "waterway": "access_point",
+        "id": "node/14462580053"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.679878,
+          -37.9278958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462584632",
+      "properties": {
+        "name": "Colours Reef",
+        "scuba_diving:bottom_type": "sand;stones;rocky",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "30.8",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462584632"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.294137,
+          -33.849912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462584641",
+      "properties": {
+        "name": "Manly Bommies",
+        "scuba_diving:bottom_type": "sand;stones;rocky",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "18",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462584641"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.292863,
+          -33.792723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462595953",
+      "properties": {
+        "historic": "wreck",
+        "name": "Coolooli",
+        "scuba_diving:bottom_type": "sand",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "49.2",
+        "scuba_diving:type": "wreck",
+        "sport": "scuba_diving",
+        "wreck:date_sunk": "1980",
+        "wreck:type": "ship",
+        "id": "node/14462595953"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.347873,
+          -33.71964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462596704",
+      "properties": {
+        "name": "Fish bowl",
+        "scuba_diving:bottom_type": "sand;coral",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "20.5",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462596704"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.981115,
+          -16.463866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462599735",
+      "properties": {
+        "name": "Gravel loader",
+        "scuba_diving:bottom_type": "sand;rocky",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "10.8",
+        "sport": "scuba_diving",
+        "waterway": "access_point",
+        "id": "node/14462599735"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.88414,
+          -34.593918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462599780",
+      "properties": {
+        "name": "Mornington pier",
+        "scuba_diving:bottom_type": "sand;mud;gravel;stones",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "7.4",
+        "sport": "scuba_diving",
+        "waterway": "access_point",
+        "id": "node/14462599780"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.033478,
+          -38.212589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462599781",
+      "properties": {
+        "access": "permit",
+        "name": "One Tree Sinkhole",
+        "natural": "cave_entrance",
+        "scuba_diving:bottom_type": "mud",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "shore;ladder",
+        "scuba_diving:maxdepth": "40",
+        "scuba_diving:type": "cavern",
+        "sport": "scuba_diving",
+        "id": "node/14462599781"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.683953,
+          -37.931582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462602397",
+      "properties": {
+        "name": "Sandras",
+        "scuba_diving:bottom_type": "sand;coral",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "19.5",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462602397"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.980408,
+          -16.465174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462606764",
+      "properties": {
+        "access": "customers",
+        "name": "Kilsby's Sinkhole",
+        "natural": "cave_entrance",
+        "scuba_diving:bottom_type": "rocky",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "ladder",
+        "scuba_diving:type": "cavern",
+        "sport": "scuba_diving",
+        "id": "node/14462606764"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.676118,
+          -37.892361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462611163",
+      "properties": {
+        "access": "permit",
+        "check_date": "2026-12-08",
+        "description": "Must be CDAA certified",
+        "fee": "yes",
+        "name": "Nettlebed Cave",
+        "natural": "cave_entrance",
+        "reservation": "required",
+        "scuba_diving:bottom_type": "mud;rocky",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "ladder",
+        "scuba_diving:maxdepth": "20",
+        "scuba_diving:type": "cave",
+        "sport": "scuba_diving",
+        "website": "https://www.forestrysa.com.au/visit-our-forests/green-triangle-forest/caving/",
+        "id": "node/14462611163"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.5486804,
+          -37.751465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462613437",
+      "properties": {
+        "name": "Middle Beach",
+        "scuba_diving:bottom_type": "sand;stones",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "15.4",
+        "sport": "scuba_diving",
+        "id": "node/14462613437"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159.076668,
+          -31.525051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462613439",
+      "properties": {
+        "name": "The Nursery",
+        "scuba_diving:bottom_type": "sand;stones;rocky",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "14.6",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462613439"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.767276,
+          -35.113306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462615786",
+      "properties": {
+        "name": "Magic point",
+        "scuba_diving:bottom_type": "stones",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462615786"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.265993,
+          -33.959555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462616046",
+      "properties": {
+        "name": "Little Hyams Beach",
+        "scuba_diving:bottom_type": "sand;rocky",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "6",
+        "sport": "scuba_diving",
+        "waterway": "access_point",
+        "id": "node/14462616046"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.693418,
+          -35.100058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462616049",
+      "properties": {
+        "name": "South island",
+        "scuba_diving:bottom_type": "sand;stones",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "17.3",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462616049"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159.072825,
+          -31.503034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462616850",
+      "properties": {
+        "name": "Malabar landslide",
+        "scuba_diving:bottom_type": "sand;stones;rocky",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "13.3",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462616850"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159.057846,
+          -31.512047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462616852",
+      "properties": {
+        "name": "Plate Top",
+        "scuba_diving:bottom_type": "sand;coral",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "22.7",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462616852"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.992716,
+          -16.422204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462620705",
+      "properties": {
+        "historic": "wreck",
+        "name": "SS Royal Shepherd",
+        "scuba_diving:bottom_type": "sand",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "28.5",
+        "scuba_diving:type": "wreck",
+        "sport": "scuba_diving",
+        "wreck:date_sunk": "1890",
+        "wreck:type": "ship",
+        "id": "node/14462620705"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.286276,
+          -33.83623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462626961",
+      "properties": {
+        "name": "Weedy valley",
+        "scuba_diving:bottom_type": "sand;stones;rocky",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "23.2",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462626961"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.768341,
+          -35.112252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462627430",
+      "properties": {
+        "name": "Old Man's Hat",
+        "scuba_diving:bottom_type": "sand;stones;rocky",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "21",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462627430"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.293665,
+          -33.821813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462627601",
+      "properties": {
+        "name": "Macquarie Lighthouse",
+        "scuba_diving:bottom_type": "stones",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "22.9",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462627601"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.286693,
+          -33.854148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462628440",
+      "properties": {
+        "description": "Exit through Clovelly",
+        "informal": "yes",
+        "name": "Shark point",
+        "reef": "rock",
+        "scuba_diving:bottom_type": "sand;stones;rocky",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "21",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "waterway": "access_point",
+        "id": "node/14462628440"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2713743,
+          -33.9148913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462628441",
+      "properties": {
+        "historic": "wreck",
+        "name": "SS Galava",
+        "scuba_diving:bottom_type": "sand",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "49.7",
+        "scuba_diving:type": "wreck",
+        "sport": "scuba_diving",
+        "wreck:date_sunk": "1913",
+        "wreck:type": "ship",
+        "id": "node/14462628441"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.513347,
+          -33.459248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462629505",
+      "properties": {
+        "name": "Rye pier",
+        "scuba_diving:bottom_type": "sand",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "pier;steps",
+        "scuba_diving:maxdepth": "6.2",
+        "sport": "scuba_diving",
+        "waterway": "access_point",
+        "id": "node/14462629505"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.822916,
+          -38.366397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462635741",
+      "properties": {
+        "name": "Sugar Loaf East",
+        "scuba_diving:bottom_type": "sand;stones",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "15.8",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462635741"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159.068564,
+          -31.505216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462640608",
+      "properties": {
+        "historic": "wreck",
+        "name": "SS Keloe",
+        "scuba_diving:bottom_type": "sand",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "49.1",
+        "scuba_diving:type": "wreck",
+        "sport": "scuba_diving",
+        "wreck:date_sunk": "1902",
+        "wreck:type": "ship",
+        "id": "node/14462640608"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.266423,
+          -33.984807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462640614",
+      "properties": {
+        "name": "The Valley",
+        "scuba_diving:bottom_type": "sand;stones;rocky",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "23.9",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462640614"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.303766,
+          -33.806112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462641307",
+      "properties": {
+        "name": "Wild (side) west",
+        "scuba_diving:bottom_type": "sand;coral",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462641307"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.994534,
+          -16.435785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14462643336",
+      "properties": {
+        "name": "The Gutters",
+        "scuba_diving:bottom_type": "sand;gravel;stones;rocky",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "18.8",
+        "scuba_diving:type": "reef",
+        "sport": "scuba_diving",
+        "id": "node/14462643336"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159.049023,
+          -31.539095
         ]
       }
     }

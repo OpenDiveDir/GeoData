@@ -24608,11 +24608,15 @@
       "type": "Feature",
       "id": "way/607216620",
       "properties": {
+        "amenity": "scuba_diving",
         "building": "yes",
+        "league": "PADI",
         "name": "Blue Marlin Dive Gili Air",
         "opening_hours": "07:30-19:30",
         "operator": "Blue Marlin Dive",
+        "scuba_diving:courses": "yes",
         "shop": "scuba_diving",
+        "sport": "scuba_diving",
         "id": "way/607216620"
       },
       "geometry": {
@@ -31644,28 +31648,28 @@
         "coordinates": [
           [
             [
-              0.0864777,
-              51.441579
+              0.0864916,
+              51.4415719
             ],
             [
-              0.086542,
-              51.4415355
+              0.0865547,
+              51.4415293
             ],
             [
-              0.0866802,
-              51.4416151
+              0.0866903,
+              51.4416073
             ],
             [
-              0.0867585,
-              51.441658
+              0.0867689,
+              51.4416524
             ],
             [
-              0.0866943,
-              51.4417023
+              0.0867057,
+              51.4416951
             ],
             [
-              0.0864777,
-              51.441579
+              0.0864916,
+              51.4415719
             ]
           ]
         ]
@@ -41971,6 +41975,48 @@
             [
               26.7203032,
               39.5646949
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1590707356",
+      "properties": {
+        "building": "yes",
+        "contact:facebook": "https://www.facebook.com/normandeep14520",
+        "email": "contact@normandeep.fr",
+        "name": "Normandeep",
+        "note": "SIRET pas encore disponible. SIREN : 819734336",
+        "phone": "+33 9 70 93 92 02",
+        "shop": "scuba_diving",
+        "website": "https://www.normandeep.fr/",
+        "id": "way/1590707356"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.476708,
+              49.1975107
+            ],
+            [
+              -0.4768136,
+              49.1972524
+            ],
+            [
+              -0.4762794,
+              49.1971591
+            ],
+            [
+              -0.4761738,
+              49.1974174
+            ],
+            [
+              -0.476708,
+              49.1975107
             ]
           ]
         ]
@@ -56500,12 +56546,14 @@
         "addr:housenumber": "133",
         "addr:postcode": "30539",
         "addr:street": "Brabeckstraße",
+        "check_date": "2026-12-09",
         "name": "Tauchschule Tauchteam WasserFest",
         "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-14:00",
         "operator": "Stefan Jakob / Barbara Brost",
         "phone": "+49 511 8989089",
         "shop": "scuba_diving",
         "website": "https://www.tauchteam-wasserfest.de/",
+        "wheelchair": "no",
         "id": "node/3719892417"
       },
       "geometry": {
@@ -73730,15 +73778,17 @@
       "type": "Feature",
       "id": "node/6109466470",
       "properties": {
-        "name": "Ocean Fit",
+        "check_date": "2026-12-07",
+        "level": "0",
+        "name": "Blue Water Diving",
         "shop": "scuba_diving",
         "id": "node/6109466470"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -15.7160822,
-          27.7835847
+          -15.71621,
+          27.7832506
         ]
       }
     },
@@ -97045,23 +97095,6 @@
     },
     {
       "type": "Feature",
-      "id": "node/12106726184",
-      "properties": {
-        "amenity": "dive_centre",
-        "name": "TaWo Diving",
-        "website": "https://tawo-diving.de",
-        "id": "node/12106726184"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.5793169,
-          50.2247291
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "node/12107683510",
       "properties": {
         "addr:block_number": "176",
@@ -110227,11 +110260,11 @@
       "type": "Feature",
       "id": "node/14435391383",
       "properties": {
-        "addr:city": "河口湖町",
+        "addr:block_number": "111",
+        "addr:city": "富士河口湖町",
         "addr:country": "JP",
-        "addr:district": "南都留郡",
-        "addr:housenumber": "111",
-        "addr:place": "本栖",
+        "addr:county": "南都留郡",
+        "addr:neighbourhood": "本栖",
         "addr:postcode": "401-0337",
         "addr:province": "山梨県",
         "amenity": "dive_centre",
@@ -110342,6 +110375,81 @@
         "coordinates": [
           -156.4427243,
           20.6549816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14465373824",
+      "properties": {
+        "addr:city": "Saint-Gilles-les-Bains",
+        "addr:housenumber": "Local 19",
+        "addr:place": "Enceinte Portuaire",
+        "addr:postcode": "97434",
+        "amenity": "dive_centre",
+        "check_date": "2026-12-05",
+        "contact:facebook": "https://www.facebook.com/plongee.oseableu",
+        "email": "plongeeoseableu@gmail.com",
+        "name": "Ô Sea Bleu",
+        "phone": "+262 262 24 23 30; +262 692 67 67 18",
+        "sport": "scuba_diving",
+        "website": "https://www.oseableu.com/",
+        "id": "node/14465373824"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2259309,
+          -21.0542609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14477294857",
+      "properties": {
+        "addr:city": "Salzburg",
+        "addr:country": "AT",
+        "addr:housenumber": "73",
+        "addr:postcode": "5020",
+        "addr:street": "Otto-von-Lilienthal-Straße",
+        "amenity": "dive_centre",
+        "email": "info@wassersportcenter.at",
+        "name": "Tauchschule Salzburg",
+        "operator": "Peter Pölzl jun.",
+        "phone": "+43 662 890259",
+        "scuba_diving:courses": "yes",
+        "website": "https://www.wassersportcenter.at/tauchschule-salzburg.html",
+        "id": "node/14477294857"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.0020078,
+          47.8078014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14480977701",
+      "properties": {
+        "addr:city": "Tettnang",
+        "addr:housenumber": "7/1",
+        "addr:postcode": "88069",
+        "addr:street": "Fünfehrlen",
+        "email": "taucherservice-werner@t-online.de",
+        "name": "Taucherservice Werner",
+        "phone": "+49 7542 509468",
+        "shop": "scuba_diving",
+        "website": "http://taucher-service-werner.de/",
+        "id": "node/14480977701"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5901979,
+          47.687526
         ]
       }
     }
