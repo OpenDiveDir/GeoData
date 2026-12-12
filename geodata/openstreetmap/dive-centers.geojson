@@ -72125,6 +72125,7 @@
       "id": "node/5824358812",
       "properties": {
         "name": "Nice Diving",
+        "name:fr": "Nice Diving",
         "phone": "+213554734016",
         "shop": "scuba_diving",
         "sport": "scuba_diving",
