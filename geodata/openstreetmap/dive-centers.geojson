@@ -7756,57 +7756,6 @@
     },
     {
       "type": "Feature",
-      "id": "way/231560722",
-      "properties": {
-        "addr:city": "Sitia",
-        "addr:postcode": "72300",
-        "addr:street": "Petras",
-        "amenity": "dive_centre",
-        "building": "yes",
-        "contact:facebook": "https://www.nicedive4u.de",
-        "email": "info@nicedive4u.de",
-        "name": "PADI Dive Center NICEDIVE4U",
-        "operator": "Michaela Guenther",
-        "payment:cash": "yes",
-        "payment:contactless": "yes",
-        "payment:credit_cards": "yes",
-        "phone": "+306987735199",
-        "scuba_diving:air_filling": "yes",
-        "scuba_diving:courses": "yes",
-        "scuba_diving:education": "yes",
-        "scuba_diving:rental": "yes",
-        "id": "way/231560722"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              10.7551561,
-              54.0015925
-            ],
-            [
-              10.7550455,
-              54.0015796
-            ],
-            [
-              10.7550851,
-              54.001462
-            ],
-            [
-              10.7551957,
-              54.0014748
-            ],
-            [
-              10.7551561,
-              54.0015925
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "way/233487891",
       "properties": {
         "addr:city": "Cambes",
@@ -34617,7 +34566,8 @@
         "amenity": "dive_centre",
         "building": "yes",
         "name": "Thoddoo Diving Center",
-        "operator": "PDH Maldives",
+        "opening_hours": "8:30-21:00",
+        "operator": "PDH Maldives Pvt Ltd",
         "scuba_diving:air_filling": "yes",
         "scuba_diving:courses": "yes",
         "scuba_diving:freediving": "yes",
@@ -42024,6 +41974,44 @@
     },
     {
       "type": "Feature",
+      "id": "way/1594860530",
+      "properties": {
+        "amenity": "dive_centre",
+        "building": "yes",
+        "name": "Nuweiba Divers",
+        "name:en": "Nuweiba Divers",
+        "id": "way/1594860530"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.6837097,
+              29.1225548
+            ],
+            [
+              34.6836802,
+              29.1225307
+            ],
+            [
+              34.6837282,
+              29.1224887
+            ],
+            [
+              34.6837578,
+              29.1225165
+            ],
+            [
+              34.6837097,
+              29.1225548
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "node/26772598",
       "properties": {
         "name": "Blue Ocean Diving",
@@ -42990,8 +42978,11 @@
       "type": "Feature",
       "id": "node/306285135",
       "properties": {
-        "name": "Calypso Diving",
+        "email": "info@calypsodivers.com",
+        "name": "Calypso Diving Centre",
+        "phone": "+356 2156 1757",
         "shop": "scuba_diving",
+        "website": "https://www.calypsodivers.com/",
         "id": "node/306285135"
       },
       "geometry": {
@@ -109234,7 +109225,6 @@
         "ref:opp:diving": "潜518",
         "shop": "scuba_diving",
         "website": "http://thee-colony.jp/",
-        "ジーコロニー": "thee colony",
         "id": "node/14392149285"
       },
       "geometry": {
@@ -110451,6 +110441,22 @@
         "coordinates": [
           9.5901979,
           47.687526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14484779940",
+      "properties": {
+        "amenity": "dive_centre",
+        "name": "Centro de Buceo Eco Divers",
+        "id": "node/14484779940"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.49014,
+          -29.1834236
         ]
       }
     }
