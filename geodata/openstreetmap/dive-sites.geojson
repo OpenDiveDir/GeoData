@@ -56874,6 +56874,92 @@
     },
     {
       "type": "Feature",
+      "id": "way/1416212152",
+      "properties": {
+        "name": "Gouldens Sinkhole",
+        "natural": "water",
+        "sport": "scuba_diving",
+        "water": "sinkhole",
+        "id": "way/1416212152"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              140.6826947,
+              -37.9464479
+            ],
+            [
+              140.6827141,
+              -37.9464504
+            ],
+            [
+              140.6827903,
+              -37.9464602
+            ],
+            [
+              140.6828581,
+              -37.9464547
+            ],
+            [
+              140.6829154,
+              -37.946441
+            ],
+            [
+              140.6829467,
+              -37.9464191
+            ],
+            [
+              140.6829606,
+              -37.9463889
+            ],
+            [
+              140.6829345,
+              -37.9463327
+            ],
+            [
+              140.6829119,
+              -37.9462765
+            ],
+            [
+              140.6828685,
+              -37.9462409
+            ],
+            [
+              140.6827868,
+              -37.9462436
+            ],
+            [
+              140.6827242,
+              -37.9462573
+            ],
+            [
+              140.6826669,
+              -37.9462834
+            ],
+            [
+              140.6826269,
+              -37.9463094
+            ],
+            [
+              140.6826269,
+              -37.9463437
+            ],
+            [
+              140.6826477,
+              -37.9464067
+            ],
+            [
+              140.6826947,
+              -37.9464479
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "way/1456388060",
       "properties": {
         "access": "private",
@@ -59796,40 +59882,6 @@
           [
             -86.7300654,
             21.1991366
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/754960519",
-      "properties": {
-        "name": "котор терак",
-        "sport": "scuba_diving",
-        "id": "way/754960519"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            72.6025245,
-            40.2633706
-          ],
-          [
-            72.6027954,
-            40.2634484
-          ],
-          [
-            72.6028463,
-            40.2633481
-          ],
-          [
-            72.602562,
-            40.2632703
-          ],
-          [
-            72.6025245,
-            40.2633706
           ]
         ]
       }
@@ -75903,17 +75955,19 @@
       "type": "Feature",
       "id": "node/663869963",
       "properties": {
-        "name": "Le Duzillet-Gouille Duzillet",
+        "name": "Etang du Duzillet",
         "scuba_diving:divespot": "yes",
-        "source": "www.dive-links.com",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "18",
         "sport": "scuba_diving",
+        "verified": "yes",
         "id": "node/663869963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.96165,
-          46.28901
+          6.961002,
+          46.2892955
         ]
       }
     },
@@ -76164,7 +76218,7 @@
       "type": "Feature",
       "id": "node/663869979",
       "properties": {
-        "name": "Lac Léman-Rivaz Gare",
+        "name": "Rivaz Gare",
         "scuba_diving:dangers": "ship",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "shore",
@@ -76240,18 +76294,20 @@
       "type": "Feature",
       "id": "node/663869987",
       "properties": {
-        "name": "Lac Léman-Minoteries",
+        "name": "Minoteries",
+        "node": "24°00'00.749\" S, 35°31'11.111\" E",
         "scuba_diving:divespot": "yes",
-        "source": "www.dive-links.com",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "90",
         "sport": "scuba_diving",
-        "verified": "no, please check and del this tag",
+        "verified": "yes",
         "id": "node/663869987"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.77819,
-          46.47415
+          6.7787997,
+          46.473657
         ]
       }
     },
@@ -76336,15 +76392,18 @@
       "properties": {
         "name": "Boudry Plage",
         "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "90",
         "source": "www.dive-links.com;Swiss-divers, SirRichi",
         "sport": "scuba_diving",
+        "verified": "yes",
         "id": "node/663869994"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.8709418,
-          46.9490376
+          6.8710967,
+          46.9489434
         ]
       }
     },
@@ -87510,17 +87569,19 @@
       "type": "Feature",
       "id": "node/665087338",
       "properties": {
-        "name": "Serrieres",
+        "name": "Serrières",
         "scuba_diving:divespot": "yes",
-        "source": "Swiss-divers, SirRichi",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "45",
         "sport": "scuba_diving",
+        "verified": "yes",
         "id": "node/665087338"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.8971111,
-          46.9786111
+          6.8974559,
+          46.9785248
         ]
       }
     },
@@ -88752,15 +88813,11 @@
       "type": "Feature",
       "id": "node/768031212",
       "properties": {
-        "alt_name": "الإسم العربي ؟",
-        "int_name": "Beacon Rock, Beacon Rock",
-        "name": "الإسم العربي ؟",
-        "name:ar": "الإسم العربي ؟",
-        "name:ar1": "الإسم العربي ؟",
-        "name:de": "Beacon Rock",
-        "name:en": "Beacon Rock",
+        "int_name": "Wreck of SS Dunraven",
+        "name": "Wreck of SS Dunraven",
+        "name:de": "Wrack der SS Dunraven",
+        "name:en": "Wreck of SS Dunraven",
         "name:fr": "Beacon Rock",
-        "place": "locality",
         "scuba_diving:type": "reef",
         "sport": "scuba_diving",
         "id": "node/768031212"
@@ -92346,7 +92403,6 @@
       "type": "Feature",
       "id": "node/859428681",
       "properties": {
-        "country": "ไทย",
         "name": "อ่าวลึก",
         "name:en": "Ao Luek",
         "name:th": "อ่าวลึก",
@@ -92504,7 +92560,6 @@
       "type": "Feature",
       "id": "node/859428997",
       "properties": {
-        "country": "ไทย",
         "name": "Shark Island",
         "scuba_diving:difficulty": "2",
         "scuba_diving:entry": "boat",
@@ -102666,7 +102721,6 @@
       "type": "Feature",
       "id": "node/3582426697",
       "properties": {
-        "country": "ไทย",
         "name": "อ่าวหินงาม",
         "name:en": "Ao Hin Ngam",
         "name:th": "อ่าวหินงาม",
@@ -102758,7 +102812,6 @@
       "id": "node/3582426705",
       "properties": {
         "alt_name:en": "Mango Bay",
-        "country": "ไทย",
         "name": "อ่าวม่วง",
         "name:en": "Mango Bay",
         "natural": "bay",
@@ -113778,6 +113831,7 @@
       "id": "node/5817312159",
       "properties": {
         "name": "Deca diving club",
+        "name:fr": "Club de plongée Deca",
         "sport": "scuba_diving",
         "id": "node/5817312159"
       },
@@ -115632,13 +115686,15 @@
         "scuba_diving:divespot": "yes",
         "sport": "scuba_diving",
         "spring:magnitude": "3",
+        "wikidata": "Q3190074",
+        "wikipedia": "en:Juniper Springs",
         "id": "node/6575351894"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.7124094,
-          29.1837035
+          -81.7125261,
+          29.1838077
         ]
       }
     },
@@ -116266,6 +116322,94 @@
     },
     {
       "type": "Feature",
+      "id": "node/6694638051",
+      "properties": {
+        "name": "Vidar",
+        "node": "47°44'22.517\"N 3°45'28.552\"W",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "seamark:type": "wreck",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/6694638051"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7577931,
+          47.7396618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6694638057",
+      "properties": {
+        "name": "Hundvaagø",
+        "node": "47°43'44.900\"N 3°39'51.854\"W",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "seamark:type": "wreck",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/6694638057"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6642081,
+          47.7289063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6694638084",
+      "properties": {
+        "name": "U171",
+        "node": "47°39'28.256\"N 3°34'51.805\"W",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "seamark:type": "wreck",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/6694638084"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5808664,
+          47.6578381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6694638085",
+      "properties": {
+        "name": "Tasso & Tapir",
+        "node": "47°39'44.986\"N 3°34'11.546\"W",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "30",
+        "seamark:type": "wreck",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/6694638085"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.569802,
+          47.6626356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "node/6702850596",
       "properties": {
         "name": "Snorkelling reef",
@@ -116568,6 +116712,50 @@
         "coordinates": [
           24.5982384,
           40.6172674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6834275587",
+      "properties": {
+        "addr:block_number": "912",
+        "addr:housenumber": "30",
+        "addr:postcode": "413-0231",
+        "club": "sport",
+        "name": "パパラギダイビングスクール",
+        "name:ja": "パパラギダイビングスクール",
+        "opening_hours": "Mo-Su 09:00-17:00",
+        "phone": "+81 557-51-8222",
+        "sport": "scuba_diving",
+        "website": "https://izu-papalagi.jp/",
+        "id": "node/6834275587"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.1229851,
+          34.8884991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6834291685",
+      "properties": {
+        "club": "sport",
+        "name": "イルカのうねりドルフィンウェーブ",
+        "name:en": "Dolphin Wave diving center",
+        "phone": "+81 557-51-6627",
+        "sport": "scuba_diving",
+        "website": "https://www.dolphinwave.net/",
+        "id": "node/6834291685"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.1239314,
+          34.8892485
         ]
       }
     },
@@ -122034,7 +122222,6 @@
         "addr:country": "Thailand",
         "addr:district": "เมืองภูเก็ต",
         "addr:province": "ภูเก็ต",
-        "country": "ไทย",
         "name": "Ao Kon Ka Re",
         "province": "ภูเก็ต",
         "scuba_diving:entry:boat": "yes",
@@ -130590,6 +130777,31 @@
     },
     {
       "type": "Feature",
+      "id": "node/13014662611",
+      "properties": {
+        "access": "permit",
+        "description": "Must be CDAA certified to dive here",
+        "fee": "no",
+        "name": "Gouldens Sinkhole",
+        "scuba_diving:bottom_type": "mud",
+        "scuba_diving:divespot": "entry",
+        "scuba_diving:entry": "ladder",
+        "scuba_diving:maxdepth": "17",
+        "scuba_diving:type": "cavern",
+        "sport": "scuba_diving",
+        "waterway": "access_point",
+        "id": "node/13014662611"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.6827141,
+          -37.9464504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "node/13020349406",
       "properties": {
         "depth": "60",
@@ -135349,31 +135561,6 @@
     },
     {
       "type": "Feature",
-      "id": "node/14441496320",
-      "properties": {
-        "access": "permit",
-        "description": "Must be CDAA certified to dive here",
-        "fee": "no",
-        "name": "Gouldens sinkhole",
-        "natural": "cave_entrance",
-        "scuba_diving:bottom_type": "mud",
-        "scuba_diving:divespot": "entry",
-        "scuba_diving:entry": "ladder",
-        "scuba_diving:maxdepth": "17",
-        "scuba_diving:type": "cavern",
-        "sport": "scuba_diving",
-        "id": "node/14441496320"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          140.6827882,
-          -37.9464713
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "node/14441620211",
       "properties": {
         "historic": "wreck",
@@ -135539,10 +135726,13 @@
       "properties": {
         "ele": "372",
         "name": "Hirondelle",
+        "node": "46°26'44.736\"N 6°51'37.076\"E",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "62",
+        "seamark:type": "wreck",
         "sport": "scuba_diving",
+        "verified": "yes",
         "id": "node/14459698751"
       },
       "geometry": {
@@ -136811,6 +137001,403 @@
         "coordinates": [
           159.049023,
           -31.539095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492686601",
+      "properties": {
+        "name": "Château de Chillion - Falaise",
+        "node": "46°24'50.846\"N 6°55'37.452\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "65",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492686601"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9268805,
+          46.4140717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492686602",
+      "properties": {
+        "name": "Glérolles",
+        "node": "46°28'22.991\"N 6°47'20.144\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "75",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492686602"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7890429,
+          46.4730373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492686603",
+      "properties": {
+        "name": "La Tour-de-Peilz - Falaise",
+        "node": "46°27'01.566\"N 6°51'15.005\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "80",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492686603"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8542452,
+          46.4503461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492693802",
+      "properties": {
+        "name": "Grandson - Crépine",
+        "node": "46°48'31.226\"N 6°39'28.292\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "40",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492693802"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6541998,
+          46.8117241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492693803",
+      "properties": {
+        "name": "Vaumarcus - Falaises",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "56",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492693803"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7605934,
+          46.8771904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492715995",
+      "properties": {
+        "name": "Amazon",
+        "node": "23°39'53.784\"S 35°35'06.410\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492715995"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5853029,
+          -23.6649624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492715996",
+      "properties": {
+        "name": "Giants Castle",
+        "node": "23°50'14.561\"S 35°33'59.652\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492715996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5667819,
+          -23.8374363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492715997",
+      "properties": {
+        "name": "Manta Reef",
+        "node": "23°58'52.586\"S 35°31'21.518\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492715997"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5228159,
+          -23.9813112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492715998",
+      "properties": {
+        "name": "Reggies",
+        "node": "23°42'45.083\"S 35°34'00.394\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492715998"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5668905,
+          -23.7125275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492715999",
+      "properties": {
+        "name": "Rbs Bottom",
+        "node": "23°58'00.192\"S 35°31'45.235\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492715999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5293945,
+          -23.9667462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492716000",
+      "properties": {
+        "name": "Salon",
+        "node": "23°49'33.978\"S 35°32'33.889\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492716000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5428021,
+          -23.8260489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492716302",
+      "properties": {
+        "name": "Pont de Thusy",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "40",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492716302"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1058975,
+          46.6882517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492727194",
+      "properties": {
+        "name": "Basse Jaune",
+        "node": "47°42'40.046\"N 3°50'21.959\"O",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "50",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492727194"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.8392873,
+          47.7110986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492727195",
+      "properties": {
+        "name": "Philomel",
+        "node": "47°42'28.678\"N 3°40'55.290\"O",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "seamark:type": "wreck",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492727195"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6680808,
+          47.707774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492778041",
+      "properties": {
+        "name": "Etang du Rosel",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "23",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492778041"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.0590287,
+          46.1279403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492805401",
+      "properties": {
+        "name": "Sherwood",
+        "node": "23°49'15.164\"S 35°33'53.280\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492805401"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5649422,
+          -23.8208757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492805402",
+      "properties": {
+        "name": "Table Top",
+        "node": "23°48'58.986\"S 35°33'54.133\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492805402"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.565185,
+          -23.8163864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492831061",
+      "properties": {
+        "name": "Cap Benat",
+        "node": "43°05'30.390\"N 6°22'16.896\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492831061"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3712507,
+          43.0913543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14492831062",
+      "properties": {
+        "name": "Pointe de la Croix",
+        "node": "42°59'38.735\"N 6°24'13.018\"E",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "boat",
+        "scuba_diving:maxdepth": "40",
+        "sport": "scuba_diving",
+        "verified": "yes",
+        "id": "node/14492831062"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4030592,
+          42.9936917
         ]
       }
     }
