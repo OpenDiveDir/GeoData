@@ -62339,11 +62339,11 @@
         "check_date": "2026-12-08",
         "mooring": "yes",
         "name": "Troppo's",
-        "scuba_diving:bottom_type": "sand;coral",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "19.1",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;coral",
         "sport": "scuba_diving",
         "id": "node/286279302"
       },
@@ -89313,6 +89313,24 @@
     },
     {
       "type": "Feature",
+      "id": "node/811372612",
+      "properties": {
+        "scuba_diving:divespot": "access_point",
+        "scuba_diving:entry": "shore",
+        "sport": "scuba_diving",
+        "waterway": "access_point",
+        "id": "node/811372612"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8841563,
+          -34.5940443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "node/820354019",
       "properties": {
         "source": "survey",
@@ -93264,10 +93282,10 @@
         "name": "Allendale East Sinkhole",
         "natural": "cave_entrance",
         "reservation": "required",
-        "scuba_diving:bottom_type": "mud;stones",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "shore",
         "scuba_diving:type": "cave",
+        "seamark:seabed_area:surface": "mud;stones",
         "sinkhole": "pit",
         "sport": "scuba_diving",
         "tourism": "viewpoint",
@@ -93512,7 +93530,7 @@
       "id": "node/1333456946",
       "properties": {
         "alt_name": "psac",
-        "leisure": "sports_centre",
+        "club": "sport",
         "name": "Portmarnock Sub-Aqua Club",
         "sport": "scuba_diving",
         "website": "http://www.psac.net/",
@@ -94691,10 +94709,10 @@
         "check_date": "2026-05-03",
         "description": "Careful of the seagrass at about 1m depth as you head in.",
         "name": "Clifton Gardens (outside the net)",
-        "scuba_diving:bottom_type": "sand",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "access_point",
         "scuba_diving:entry": "shore",
         "scuba_diving:maxdepth": "12",
+        "seamark:seabed_area:surface": "sand",
         "sport": "scuba_diving",
         "waterway": "access_point",
         "id": "node/1660078071"
@@ -94713,9 +94731,9 @@
       "properties": {
         "check_date": "2026-05-03",
         "name": "Clifton Gardens (inside the net)",
-        "scuba_diving:bottom_type": "sand",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "access_point",
         "scuba_diving:entry": "shore",
+        "seamark:seabed_area:surface": "sand",
         "sport": "scuba_diving",
         "waterway": "access_point",
         "id": "node/1660078076"
@@ -101859,10 +101877,10 @@
         "name": "Gordons Bay Underwater Trip Start",
         "note": "chain along seafloor as route to follow",
         "note2": "No physical tag for this sport tag, because there is a physical sign that this is a scuba/snorkle spot",
-        "scuba_diving:bottom_type": "sand;stones;rocky",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "shore",
         "scuba_diving:maxdepth": "14",
+        "seamark:seabed_area:surface": "sand;stones;rocky",
         "sport": "scuba_diving",
         "tourism": "attraction",
         "waterway": "access_point",
@@ -108042,7 +108060,7 @@
       "id": "node/4501925870",
       "properties": {
         "layer": "-1",
-        "name": "Plongée Australe",
+        "name": "Kazabul",
         "sport": "scuba_diving",
         "id": "node/4501925870"
       },
@@ -110693,6 +110711,7 @@
       "id": "node/5033374910",
       "properties": {
         "name": "Centre de plongée de Babou",
+        "phone": "+687428359",
         "sport": "scuba_diving",
         "id": "node/5033374910"
       },
@@ -119565,6 +119584,27 @@
     },
     {
       "type": "Feature",
+      "id": "node/7456208185",
+      "properties": {
+        "name": "Gravel Loader",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "10.8",
+        "seamark:seabed_area:surface": "sand;rocky",
+        "sport": "scuba_diving",
+        "tourism": "attraction",
+        "id": "node/7456208185"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8843639,
+          -34.5937792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "node/7574515246",
       "properties": {
         "amenity": "scuba_diving",
@@ -122179,10 +122219,10 @@
         "fee": "no",
         "name": "Pines Cave",
         "natural": "cave_entrance",
-        "scuba_diving:bottom_type": "stones;rocky",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "steps",
         "scuba_diving:type": "cave",
+        "seamark:seabed_area:surface": "stones;rocky",
         "sinkhole": "pit",
         "sport": "scuba_diving",
         "id": "node/9403922707"
@@ -125071,10 +125111,10 @@
       "properties": {
         "leisure": "slipway",
         "name": "Malabar Boat Ramp",
-        "scuba_diving:bottom_type": "sand;stones",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "shore",
         "scuba_diving:maxdepth": "5",
+        "seamark:seabed_area:surface": "sand;stones",
         "sport": "scuba_diving",
         "id": "node/10907604601"
       },
@@ -135520,11 +135560,11 @@
       "properties": {
         "historic": "wreck",
         "name": "SS Annie M Miller",
-        "scuba_diving:bottom_type": "sand",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "44",
         "scuba_diving:type": "wreck",
+        "seamark:seabed_area:surface": "sand",
         "sport": "scuba_diving",
         "wreck:date_sunk": "1929",
         "wreck:type": "ship",
@@ -135543,11 +135583,11 @@
       "id": "node/14441491079",
       "properties": {
         "name": "Liv's Crack",
-        "scuba_diving:bottom_type": "sand;stones;rocky",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "17",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;stones;rocky",
         "sport": "scuba_diving",
         "id": "node/14441491079"
       },
@@ -135565,11 +135605,11 @@
       "properties": {
         "historic": "wreck",
         "name": "SS Undola",
-        "scuba_diving:bottom_type": "sand",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "45",
         "scuba_diving:type": "wreck",
+        "seamark:seabed_area:surface": "sand",
         "sport": "scuba_diving",
         "wreck:date_sunk": "1918",
         "wreck:type": "ship",
@@ -136204,10 +136244,10 @@
       "id": "node/14462554923",
       "properties": {
         "name": "Blue lagoon",
-        "scuba_diving:bottom_type": "sand;coral",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;coral",
         "sport": "scuba_diving",
         "id": "node/14462554923"
       },
@@ -136223,11 +136263,12 @@
       "type": "Feature",
       "id": "node/14462559858",
       "properties": {
+        "check_date": "2026-06-20",
         "name": "Blair Athol Mine",
-        "scuba_diving:bottom_type": "mud",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "shore",
         "scuba_diving:type": "mine",
+        "seamark:seabed_area:surface": "mud",
         "sport": "scuba_diving",
         "id": "node/14462559858"
       },
@@ -136244,11 +136285,11 @@
       "id": "node/14462562546",
       "properties": {
         "name": "Cheese bommie",
-        "scuba_diving:bottom_type": "sand;coral",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "19.5",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;coral",
         "sport": "scuba_diving",
         "id": "node/14462562546"
       },
@@ -136266,11 +136307,11 @@
       "properties": {
         "historic": "wreck",
         "name": "Barge 21",
-        "scuba_diving:bottom_type": "sand",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "58",
         "scuba_diving:type": "wreck",
+        "seamark:seabed_area:surface": "sand",
         "sport": "scuba_diving",
         "wreck:type": "barge",
         "id": "node/14462563378"
@@ -136288,11 +136329,11 @@
       "id": "node/14462565232",
       "properties": {
         "name": "Blue Fish Point",
-        "scuba_diving:bottom_type": "sand;stones",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "24.7",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;stones",
         "sport": "scuba_diving",
         "id": "node/14462565232"
       },
@@ -136310,11 +136351,11 @@
       "properties": {
         "historic": "wreck",
         "name": "SS Tuggerah",
-        "scuba_diving:bottom_type": "sand",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "46.9",
         "scuba_diving:type": "wreck",
+        "seamark:seabed_area:surface": "sand",
         "sport": "scuba_diving",
         "wreck:date_sunk": "1919",
         "wreck:type": "ship",
@@ -136333,11 +136374,11 @@
       "id": "node/14462580039",
       "properties": {
         "name": "Coral garden",
-        "scuba_diving:bottom_type": "sand;coral",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "15",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;coral",
         "sport": "scuba_diving",
         "id": "node/14462580039"
       },
@@ -136356,10 +136397,10 @@
         "access": "permit",
         "fee": "no",
         "name": "Little Blue Lake",
-        "scuba_diving:bottom_type": "mud",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "pier;ladder",
         "scuba_diving:maxdepth": "34.2",
+        "seamark:seabed_area:surface": "mud",
         "sport": "scuba_diving",
         "waterway": "access_point",
         "id": "node/14462580053"
@@ -136377,11 +136418,11 @@
       "id": "node/14462584632",
       "properties": {
         "name": "Colours Reef",
-        "scuba_diving:bottom_type": "sand;stones;rocky",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "30.8",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;stones;rocky",
         "sport": "scuba_diving",
         "id": "node/14462584632"
       },
@@ -136398,11 +136439,11 @@
       "id": "node/14462584641",
       "properties": {
         "name": "Manly Bommies",
-        "scuba_diving:bottom_type": "sand;stones;rocky",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "18",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;stones;rocky",
         "sport": "scuba_diving",
         "id": "node/14462584641"
       },
@@ -136420,11 +136461,11 @@
       "properties": {
         "historic": "wreck",
         "name": "Coolooli",
-        "scuba_diving:bottom_type": "sand",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "49.2",
         "scuba_diving:type": "wreck",
+        "seamark:seabed_area:surface": "sand",
         "sport": "scuba_diving",
         "wreck:date_sunk": "1980",
         "wreck:type": "ship",
@@ -136443,11 +136484,11 @@
       "id": "node/14462596704",
       "properties": {
         "name": "Fish bowl",
-        "scuba_diving:bottom_type": "sand;coral",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "20.5",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;coral",
         "sport": "scuba_diving",
         "id": "node/14462596704"
       },
@@ -136461,34 +136502,13 @@
     },
     {
       "type": "Feature",
-      "id": "node/14462599735",
-      "properties": {
-        "name": "Gravel loader",
-        "scuba_diving:bottom_type": "sand;rocky",
-        "scuba_diving:divespot": "entry",
-        "scuba_diving:entry": "shore",
-        "scuba_diving:maxdepth": "10.8",
-        "sport": "scuba_diving",
-        "waterway": "access_point",
-        "id": "node/14462599735"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          150.88414,
-          -34.593918
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "node/14462599780",
       "properties": {
         "name": "Mornington pier",
-        "scuba_diving:bottom_type": "sand;mud;gravel;stones",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "shore",
         "scuba_diving:maxdepth": "7.4",
+        "seamark:seabed_area:surface": "sand;mud;gravel;stones",
         "sport": "scuba_diving",
         "waterway": "access_point",
         "id": "node/14462599780"
@@ -136508,11 +136528,11 @@
         "access": "permit",
         "name": "One Tree Sinkhole",
         "natural": "cave_entrance",
-        "scuba_diving:bottom_type": "mud",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "shore;ladder",
         "scuba_diving:maxdepth": "40",
         "scuba_diving:type": "cavern",
+        "seamark:seabed_area:surface": "mud",
         "sport": "scuba_diving",
         "id": "node/14462599781"
       },
@@ -136529,11 +136549,11 @@
       "id": "node/14462602397",
       "properties": {
         "name": "Sandras",
-        "scuba_diving:bottom_type": "sand;coral",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "19.5",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;coral",
         "sport": "scuba_diving",
         "id": "node/14462602397"
       },
@@ -136552,10 +136572,10 @@
         "access": "customers",
         "name": "Kilsby's Sinkhole",
         "natural": "cave_entrance",
-        "scuba_diving:bottom_type": "rocky",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "ladder",
         "scuba_diving:type": "cavern",
+        "seamark:seabed_area:surface": "rocky",
         "sport": "scuba_diving",
         "id": "node/14462606764"
       },
@@ -136578,11 +136598,11 @@
         "name": "Nettlebed Cave",
         "natural": "cave_entrance",
         "reservation": "required",
-        "scuba_diving:bottom_type": "mud;rocky",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "ladder",
         "scuba_diving:maxdepth": "20",
         "scuba_diving:type": "cave",
+        "seamark:seabed_area:surface": "mud;rocky",
         "sport": "scuba_diving",
         "website": "https://www.forestrysa.com.au/visit-our-forests/green-triangle-forest/caving/",
         "id": "node/14462611163"
@@ -136600,10 +136620,10 @@
       "id": "node/14462613437",
       "properties": {
         "name": "Middle Beach",
-        "scuba_diving:bottom_type": "sand;stones",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "15.4",
+        "seamark:seabed_area:surface": "sand;stones",
         "sport": "scuba_diving",
         "id": "node/14462613437"
       },
@@ -136620,11 +136640,11 @@
       "id": "node/14462613439",
       "properties": {
         "name": "The Nursery",
-        "scuba_diving:bottom_type": "sand;stones;rocky",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "14.6",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;stones;rocky",
         "sport": "scuba_diving",
         "id": "node/14462613439"
       },
@@ -136641,10 +136661,10 @@
       "id": "node/14462615786",
       "properties": {
         "name": "Magic point",
-        "scuba_diving:bottom_type": "stones",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "stones",
         "sport": "scuba_diving",
         "id": "node/14462615786"
       },
@@ -136661,10 +136681,10 @@
       "id": "node/14462616046",
       "properties": {
         "name": "Little Hyams Beach",
-        "scuba_diving:bottom_type": "sand;rocky",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "shore",
         "scuba_diving:maxdepth": "6",
+        "seamark:seabed_area:surface": "sand;rocky",
         "sport": "scuba_diving",
         "waterway": "access_point",
         "id": "node/14462616046"
@@ -136682,11 +136702,11 @@
       "id": "node/14462616049",
       "properties": {
         "name": "South island",
-        "scuba_diving:bottom_type": "sand;stones",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "17.3",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;stones",
         "sport": "scuba_diving",
         "id": "node/14462616049"
       },
@@ -136703,11 +136723,11 @@
       "id": "node/14462616850",
       "properties": {
         "name": "Malabar landslide",
-        "scuba_diving:bottom_type": "sand;stones;rocky",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "13.3",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;stones;rocky",
         "sport": "scuba_diving",
         "id": "node/14462616850"
       },
@@ -136724,11 +136744,11 @@
       "id": "node/14462616852",
       "properties": {
         "name": "Plate Top",
-        "scuba_diving:bottom_type": "sand;coral",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "22.7",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;coral",
         "sport": "scuba_diving",
         "id": "node/14462616852"
       },
@@ -136746,11 +136766,11 @@
       "properties": {
         "historic": "wreck",
         "name": "SS Royal Shepherd",
-        "scuba_diving:bottom_type": "sand",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "28.5",
         "scuba_diving:type": "wreck",
+        "seamark:seabed_area:surface": "sand",
         "sport": "scuba_diving",
         "wreck:date_sunk": "1890",
         "wreck:type": "ship",
@@ -136769,11 +136789,11 @@
       "id": "node/14462626961",
       "properties": {
         "name": "Weedy valley",
-        "scuba_diving:bottom_type": "sand;stones;rocky",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "23.2",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;stones;rocky",
         "sport": "scuba_diving",
         "id": "node/14462626961"
       },
@@ -136790,11 +136810,11 @@
       "id": "node/14462627430",
       "properties": {
         "name": "Old Man's Hat",
-        "scuba_diving:bottom_type": "sand;stones;rocky",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "21",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;stones;rocky",
         "sport": "scuba_diving",
         "id": "node/14462627430"
       },
@@ -136811,11 +136831,11 @@
       "id": "node/14462627601",
       "properties": {
         "name": "Macquarie Lighthouse",
-        "scuba_diving:bottom_type": "stones",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "22.9",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "stones",
         "sport": "scuba_diving",
         "id": "node/14462627601"
       },
@@ -136835,11 +136855,11 @@
         "informal": "yes",
         "name": "Shark point",
         "reef": "rock",
-        "scuba_diving:bottom_type": "sand;stones;rocky",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "shore",
         "scuba_diving:maxdepth": "21",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;stones;rocky",
         "sport": "scuba_diving",
         "waterway": "access_point",
         "id": "node/14462628440"
@@ -136858,11 +136878,11 @@
       "properties": {
         "historic": "wreck",
         "name": "SS Galava",
-        "scuba_diving:bottom_type": "sand",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "49.7",
         "scuba_diving:type": "wreck",
+        "seamark:seabed_area:surface": "sand",
         "sport": "scuba_diving",
         "wreck:date_sunk": "1913",
         "wreck:type": "ship",
@@ -136881,10 +136901,10 @@
       "id": "node/14462629505",
       "properties": {
         "name": "Rye pier",
-        "scuba_diving:bottom_type": "sand",
-        "scuba_diving:divespot": "entry",
+        "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "pier;steps",
         "scuba_diving:maxdepth": "6.2",
+        "seamark:seabed_area:surface": "sand",
         "sport": "scuba_diving",
         "waterway": "access_point",
         "id": "node/14462629505"
@@ -136902,11 +136922,11 @@
       "id": "node/14462635741",
       "properties": {
         "name": "Sugar Loaf East",
-        "scuba_diving:bottom_type": "sand;stones",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "15.8",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;stones",
         "sport": "scuba_diving",
         "id": "node/14462635741"
       },
@@ -136924,11 +136944,11 @@
       "properties": {
         "historic": "wreck",
         "name": "SS Keloe",
-        "scuba_diving:bottom_type": "sand",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "49.1",
         "scuba_diving:type": "wreck",
+        "seamark:seabed_area:surface": "sand",
         "sport": "scuba_diving",
         "wreck:date_sunk": "1902",
         "wreck:type": "ship",
@@ -136947,11 +136967,11 @@
       "id": "node/14462640614",
       "properties": {
         "name": "The Valley",
-        "scuba_diving:bottom_type": "sand;stones;rocky",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "23.9",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;stones;rocky",
         "sport": "scuba_diving",
         "id": "node/14462640614"
       },
@@ -136968,10 +136988,10 @@
       "id": "node/14462641307",
       "properties": {
         "name": "Wild (side) west",
-        "scuba_diving:bottom_type": "sand;coral",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;coral",
         "sport": "scuba_diving",
         "id": "node/14462641307"
       },
@@ -136988,11 +137008,11 @@
       "id": "node/14462643336",
       "properties": {
         "name": "The Gutters",
-        "scuba_diving:bottom_type": "sand;gravel;stones;rocky",
         "scuba_diving:divespot": "yes",
         "scuba_diving:entry": "boat",
         "scuba_diving:maxdepth": "18.8",
         "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;gravel;stones;rocky",
         "sport": "scuba_diving",
         "id": "node/14462643336"
       },
@@ -137398,6 +137418,28 @@
         "coordinates": [
           6.4030592,
           42.9936917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14505754906",
+      "properties": {
+        "canoe": "no",
+        "fee": "no",
+        "name": "Suba Dive Pontoon",
+        "scuba_diving:divespot": "yes",
+        "sport": "scuba_diving",
+        "surface": "concrete",
+        "trailer": "no",
+        "waterway": "access_point",
+        "id": "node/14505754906"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.773322,
+          -38.3571921
         ]
       }
     }
