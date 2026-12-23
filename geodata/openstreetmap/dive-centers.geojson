@@ -8922,24 +8922,24 @@
         "coordinates": [
           [
             [
-              -17.1910239,
-              28.0304659
+              -17.1910396,
+              28.0304459
             ],
             [
-              -17.191038,
-              28.0304475
+              -17.1910458,
+              28.0304376
             ],
             [
-              -17.1908711,
-              28.0303484
+              -17.1908771,
+              28.0303389
             ],
             [
-              -17.190857,
-              28.0303668
+              -17.1908709,
+              28.0303471
             ],
             [
-              -17.1910239,
-              28.0304659
+              -17.1910396,
+              28.0304459
             ]
           ]
         ]
@@ -12430,7 +12430,7 @@
       "type": "Feature",
       "id": "way/327091594",
       "properties": {
-        "check_date": "2025-05-15",
+        "check_date": "2026-12-17",
         "name": "Diversity",
         "note": "Air Guns, Scuba Diving, Radio Control Models",
         "phone": "+44 1707 662280",
@@ -20267,43 +20267,6 @@
             [
               -5.0793923,
               50.4140095
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/477339722",
-      "properties": {
-        "amenity": "dive_centre",
-        "building": "yes",
-        "name": "JR Services",
-        "id": "way/477339722"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -3.3268164,
-              50.8626008
-            ],
-            [
-              -3.3270178,
-              50.8624939
-            ],
-            [
-              -3.3269324,
-              50.8624298
-            ],
-            [
-              -3.326731,
-              50.8625367
-            ],
-            [
-              -3.3268164,
-              50.8626008
             ]
           ]
         ]
@@ -29760,7 +29723,8 @@
       "id": "way/857929991",
       "properties": {
         "building": "yes",
-        "name": "Snorkel and Dive Safari",
+        "check_date": "2026-12-21",
+        "name": "Raid Dive Centre",
         "shop": "scuba_diving",
         "id": "way/857929991"
       },
@@ -41137,11 +41101,11 @@
         "operator": "Diving Indo",
         "phone": "+62 823-3904-0200",
         "scuba_diving:courses": "yes",
-        "scuba_diving:divespot": "yes",
         "scuba_diving:education": "yes",
         "scuba_diving:organization": "yes",
         "scuba_diving:rental": "yes",
         "scuba_diving:spoken_languages": "en;ru;pl",
+        "shop": "scuba_diving",
         "sport": "scuba_diving",
         "website": "https://www.diving-indo.com/",
         "website:ru": "https://diving-indo.ru/",
@@ -52311,6 +52275,7 @@
         "addr:housenumber": "40A",
         "addr:postcode": "3031AD",
         "addr:street": "Admiraal de Ruyterweg",
+        "check_date": "2026-12-17",
         "compressed_air": "yes",
         "contact:facebook": "sublub.nl",
         "email": "rotterdam@sublub.nl",
@@ -66486,8 +66451,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          102.7173153,
-          5.9140326
+          102.7172644,
+          5.9140238
         ]
       }
     },
@@ -89464,9 +89429,10 @@
       "type": "Feature",
       "id": "node/10176365024",
       "properties": {
-        "name": "パシフィカダイビングセンターさいたま店",
-        "opening_hours": "\"11:00-19:00\n(火曜・隔週水曜定休)\n\n11:00am - 7:00pm\n(Closed on Tue and every other Wed)\"",
-        "phone": "+81486425730",
+        "branch": "さいたま店",
+        "name": "パシフィカダイビングセンター",
+        "opening_hours": "11:00-19:00(火曜・隔週水曜定休)",
+        "phone": "+81-486425730",
         "shop": "scuba_diving",
         "id": "node/10176365024"
       },
@@ -90630,30 +90596,6 @@
     },
     {
       "type": "Feature",
-      "id": "node/10723180747",
-      "properties": {
-        "addr:city": "Coina",
-        "addr:housenumber": "Km18",
-        "addr:street": "EN 10",
-        "brand": "Casco Antiguo",
-        "email": "portugal@cascoantiguo.com",
-        "name": "Casco Antiguo Portugal",
-        "opening_hours": "Tu-Fr 11:00-13:00,15:30-19:00; Sa 10:00-13:00,14:00-18:00; Su-Mo off",
-        "phone": "+351 212109260",
-        "shop": "scuba_diving",
-        "website": "https://www.cascoantiguo.com/en/content/shop-coina",
-        "id": "node/10723180747"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.0445919,
-          38.5873806
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "node/10731079749",
       "properties": {
         "addr:street:en": "Aphrodite Street",
@@ -91000,8 +90942,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.8892549,
-          -26.8439528
+          32.8891405,
+          -26.8438002
         ]
       }
     },
@@ -97447,19 +97389,18 @@
       "type": "Feature",
       "id": "node/12172760626",
       "properties": {
-        "addr:city": "Hendaye",
-        "addr:housenumber": "10",
-        "addr:postcode": "64700",
-        "addr:street": "Rue des Orangers",
         "amenity": "dive_centre",
-        "email": "info@urpean.com",
-        "mobile": "+33 6 88 74 68 69",
-        "name": "CLUB SUBAQUATIQUE URPEAN",
-        "operator": "CLUB SUBAQUATIQUE URPEAN",
+        "contact:city": "Hendaye",
+        "contact:email": "info@urpean.com",
+        "contact:housenumber": "10",
+        "contact:mobile": "+33 6 88 74 68 69",
+        "contact:postcode": "64700",
+        "contact:street": "Rue des Orangers",
+        "contact:website": "https://www.urpean.com/",
+        "name": "Club subaquatique Urpean",
         "scuba_diving:air_filling": "yes",
         "scuba_diving:courses": "yes",
         "scuba_diving:dive": "yes",
-        "website": "https://www.urpean.com/",
         "id": "node/12172760626"
       },
       "geometry": {
@@ -105150,8 +105091,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          128.6502886,
-          27.3943433
+          128.6502874,
+          27.3943685
         ]
       }
     },
@@ -106671,6 +106612,7 @@
         "description": "Centro de buceo con certificaciones PADI; tours en Playa del Carmen, Puerto Morelos, Cozumel, Isla Mujeres (MUSA), cenotes, tiburón toro y pecios",
         "name": "Chill and Go Diving",
         "shop": "scuba_diving",
+        "slogan": "Dive into Adventure",
         "id": "node/14324322916"
       },
       "geometry": {
@@ -108186,7 +108128,6 @@
       "properties": {
         "addr:city": "Willemstad",
         "addr:country": "CW",
-        "addr:housenumber": "394",
         "addr:street": "Caracasbaaiweg",
         "amenity": "dive_centre",
         "email": "hello@thelittlegreenboat.eco",
@@ -108204,8 +108145,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.8649584,
-          12.0802474
+          -68.8612248,
+          12.0701546
         ]
       }
     },
@@ -110005,7 +109946,7 @@
         "note": "推定位置",
         "ref:opp:diving": "潜714",
         "scuba_diving:courses": "yes",
-        "scuba_diving:guide": "yes",
+        "scuba_diving:guided_tours": "yes",
         "scuba_diving:rental": "yes",
         "website": "https://alterdive.com/",
         "id": "node/14401007934"
@@ -110064,7 +110005,7 @@
         "name:ja-Latn": "Oku-sensui",
         "ref:opp:diving": "潜364",
         "scuba_diving:courses": "no",
-        "scuba_diving:guide": "yes",
+        "scuba_diving:guided_tours": "yes",
         "scuba_diving:rental": "customer",
         "website": "https://oku-sensui.jimdofree.com/",
         "id": "node/14401007936"
@@ -110457,6 +110398,78 @@
         "coordinates": [
           -71.49014,
           -29.1834236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14496606740",
+      "properties": {
+        "addr:city": "姫路市",
+        "addr:country": "JP",
+        "addr:housenumber": "2-25-2",
+        "addr:place": "神屋町",
+        "addr:postcode": "670-0836",
+        "addr:province": "兵庫県",
+        "contact:phone": "+81 79 282 5566",
+        "name": "Cocomo",
+        "official_name": "株式会社ココモ",
+        "opening_hours": "14:00-20:00",
+        "shop": "scuba_diving",
+        "website": "https://cocomo.jp/",
+        "id": "node/14496606740"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.7054788,
+          34.8298605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14499930948",
+      "properties": {
+        "addr:city": "Pont-de-Salars",
+        "addr:housenumber": "917",
+        "addr:postcode": "12290",
+        "addr:street": "Avenue de Rodez",
+        "name": "OCEANDIVING",
+        "opening_hours": "Lu-Ve 10:00 12:30 14:00 18:00",
+        "phone": "+33658498927",
+        "scuba_diving:equipement_nautique": "yes",
+        "scuba_diving:equipements_de_pêche": "yes",
+        "scuba_diving:repair": "yes",
+        "shop": "scuba_diving",
+        "website": "https://oceandivingpro.com",
+        "id": "node/14499930948"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7230412,
+          44.283729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14511589772",
+      "properties": {
+        "email": "hello@scubamalta.com",
+        "level": "-5",
+        "name": "Scuba Malta",
+        "phone": "+356 9942 6729",
+        "shop": "scuba_diving",
+        "website": "https://scubamalta.com/dive-centers-malta/st-julians/",
+        "id": "node/14511589772"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4949246,
+          35.9225136
         ]
       }
     }

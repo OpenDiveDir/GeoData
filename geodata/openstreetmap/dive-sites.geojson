@@ -136502,27 +136502,6 @@
     },
     {
       "type": "Feature",
-      "id": "node/14462599780",
-      "properties": {
-        "name": "Mornington pier",
-        "scuba_diving:divespot": "yes",
-        "scuba_diving:entry": "shore",
-        "scuba_diving:maxdepth": "7.4",
-        "seamark:seabed_area:surface": "sand;mud;gravel;stones",
-        "sport": "scuba_diving",
-        "waterway": "access_point",
-        "id": "node/14462599780"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.033478,
-          -38.212589
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "node/14462599781",
       "properties": {
         "access": "permit",
@@ -136893,27 +136872,6 @@
         "coordinates": [
           151.513347,
           -33.459248
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "node/14462629505",
-      "properties": {
-        "name": "Rye pier",
-        "scuba_diving:divespot": "yes",
-        "scuba_diving:entry": "pier;steps",
-        "scuba_diving:maxdepth": "6.2",
-        "seamark:seabed_area:surface": "sand",
-        "sport": "scuba_diving",
-        "waterway": "access_point",
-        "id": "node/14462629505"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.822916,
-          -38.366397
         ]
       }
     },
@@ -137440,6 +137398,73 @@
         "coordinates": [
           144.773322,
           -38.3571921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14508192284",
+      "properties": {
+        "highway": "ladder",
+        "material": "metal",
+        "name": "Mornington pier",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:maxdepth": "7.4",
+        "seamark:seabed_area:surface": "sand;mud;gravel;stones",
+        "sport": "scuba_diving",
+        "waterway": "access_point",
+        "id": "node/14508192284"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.0335381,
+          -38.2126575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14508313407",
+      "properties": {
+        "check_date": "2026-12-21",
+        "name": "Bare Island (west)",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;gravel;stones;rocky",
+        "sport": "scuba_diving",
+        "waterway": "access_point",
+        "id": "node/14508313407"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.231543,
+          -33.99132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14508419311",
+      "properties": {
+        "check_date": "2024-12-15",
+        "name": "Bare Island (east)",
+        "scuba_diving:divespot": "yes",
+        "scuba_diving:entry": "shore",
+        "scuba_diving:type": "reef",
+        "seamark:seabed_area:surface": "sand;gravel;stones;rocky",
+        "sport": "scuba_diving",
+        "waterway": "access_point",
+        "id": "node/14508419311"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.232116,
+          -33.990784
         ]
       }
     }
