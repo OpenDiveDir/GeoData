@@ -12938,7 +12938,7 @@
         "league": "PADI",
         "name": "Hatts Diving Headquarters",
         "opening_hours": "Mo-Fr 08:30-18:00; Sa 08:30-17:00; Su off",
-        "phone": "+1-321-723-5932",
+        "phone": "+1 321-723-5932",
         "roof:levels": "0",
         "roof:shape": "gabled",
         "scuba_diving:air_filling": "yes",
@@ -100795,8 +100795,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.1307361,
-          45.8974626
+          6.1307959,
+          45.8974501
         ]
       }
     },
@@ -110470,6 +110470,51 @@
         "coordinates": [
           14.4949246,
           35.9225136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14517424089",
+      "properties": {
+        "addr:city": "Santa Barbara",
+        "addr:housenumber": "132",
+        "addr:postcode": "93101",
+        "addr:state": "CA",
+        "addr:street": "Santa Barbara Street",
+        "addr:unit": "5C",
+        "check_date": "2026-12-23",
+        "contact:instagram": "https://www.instagram.com/saltydogdiveservice",
+        "contact:linkedin": "https://www.linkedin.com/company/salty-dog-dive-service",
+        "contact:yelp": "https://www.yelp.com/biz/salty-dog-dive-service-santa-barbara",
+        "email": "saltydogdiveservice@gmail.com",
+        "name": "Salty Dog Dive Service",
+        "phone": "+1 805-962-9009",
+        "shop": "scuba_diving",
+        "website": "https://www.saltydogdiveservice.com/",
+        "id": "node/14517424089"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.6885236,
+          34.4162384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14517859962",
+      "properties": {
+        "amenity": "dive_centre",
+        "name": "Daroyen Village",
+        "id": "node/14517859962"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.6758838,
+          -0.5574844
         ]
       }
     }

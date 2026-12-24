@@ -5491,6 +5491,7 @@
       "id": "way/24789656",
       "properties": {
         "harbour": "yes",
+        "name": "Doca de Pesca",
         "natural": "water",
         "seamark:harbour:category": "fishing",
         "tidal": "yes",
@@ -75538,24 +75539,24 @@
               53.5720298
             ],
             [
-              8.5496366,
-              53.571941
+              8.5496376,
+              53.5719409
             ],
             [
-              8.5496301,
-              53.5718923
+              8.549634,
+              53.5719132
             ],
             [
-              8.549987,
-              53.5718768
+              8.5500039,
+              53.5718964
             ],
             [
-              8.5503407,
-              53.5718702
+              8.550344,
+              53.5718809
             ],
             [
-              8.5503457,
-              53.5719078
+              8.5503476,
+              53.5719077
             ],
             [
               8.5503728,
@@ -171048,6 +171049,10 @@
             [
               -79.3700463,
               43.1860326
+            ],
+            [
+              -79.3700464,
+              43.1858651
             ],
             [
               -79.3700465,
@@ -308092,6 +308097,10 @@
               42.562513
             ],
             [
+              -8.8315532,
+              42.5623482
+            ],
+            [
               -8.8316612,
               42.5621344
             ],
@@ -336465,11 +336474,11 @@
       "type": "Feature",
       "id": "way/1041619027",
       "properties": {
+        "area": "yes",
         "landuse": "harbour",
-        "leisure": "marina",
+        "man_made": "breakwater",
         "name": "Porto de Vilanova de Arousa",
         "name:gl": "Porto de Vilanova de Arousa",
-        "seamark:harbour:category": "marina",
         "seamark:type": "harbour",
         "wikidata": "Q133730971",
         "id": "way/1041619027"
@@ -431062,16 +431071,15 @@
         "addr:housenumber": "2",
         "addr:place": "Eden",
         "addr:postcode": "37120",
-        "addr:street": "Paratiisinkatu",
+        "addr:street": "Paratiisikatu",
         "bdouble": "delivery",
         "canoe": "yes",
         "capacity": "108",
         "capacity:berths": "108",
-        "charge": "Sopimuksen mukaan",
         "contact:email:visitor": "eden@scandichotels.com",
-        "contact:phone:visitor": "+358 300308436",
+        "contact:phone:visitor": "+358 03 4108 1627",
         "emergency": "destination",
-        "fee": "yes",
+        "fee": "no",
         "goods": "delivery",
         "harbour": "yes",
         "harbour:boat_hoist": "no",
@@ -431107,7 +431115,6 @@
         "harbour:water_tap": "yes",
         "harbour_master": "Scandic Eden Nokia",
         "hgv": "delivery",
-        "image": "https://visitnokia.fi/wp-content/uploads/2021/05/nokian-satama.jpg",
         "internet_access": "wlan",
         "internet_access:fee": "yes",
         "leisure": "marina",
@@ -431127,7 +431134,7 @@
         "operator": "Nokian Eden",
         "payment:lasku": "yes",
         "payment:online": "yes",
-        "phone": "+358 300308436",
+        "phone": "+358 03 4108 1627",
         "power_supply": "no",
         "private": "no",
         "sanitary_dump_station": "no",
@@ -448253,6 +448260,7 @@
       "id": "way/1565339892",
       "properties": {
         "landuse": "harbour",
+        "subject": "wind_turbine",
         "id": "way/1565339892"
       },
       "geometry": {
@@ -461510,6 +461518,7 @@
         "seamark:name": "Lindauer Segler-Club",
         "seamark:type": "harbour",
         "shower": "yes",
+        "toilets": "yes",
         "website": "https://www.lsc.de/",
         "id": "way/1587325135"
       },
@@ -462084,77 +462093,6 @@
     },
     {
       "type": "Feature",
-      "id": "way/1592077446",
-      "properties": {
-        "landuse": "harbour",
-        "id": "way/1592077446"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -53.2027473,
-              47.6497164
-            ],
-            [
-              -53.2030593,
-              47.6495051
-            ],
-            [
-              -53.2030008,
-              47.6493647
-            ],
-            [
-              -53.2029806,
-              47.6492706
-            ],
-            [
-              -53.2030156,
-              47.6491593
-            ],
-            [
-              -53.2029156,
-              47.6491682
-            ],
-            [
-              -53.2027714,
-              47.6491911
-            ],
-            [
-              -53.2028021,
-              47.6493121
-            ],
-            [
-              -53.2028237,
-              47.6493819
-            ],
-            [
-              -53.2028275,
-              47.6494134
-            ],
-            [
-              -53.2027605,
-              47.6494198
-            ],
-            [
-              -53.2024753,
-              47.6496082
-            ],
-            [
-              -53.2026655,
-              47.6497147
-            ],
-            [
-              -53.2027473,
-              47.6497164
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "way/1593186004",
       "properties": {
         "landuse": "harbour",
@@ -462669,10 +462607,10 @@
         "leisure": "marina",
         "maxheight": "2.28",
         "maxlength": "12",
-        "name": "Passanten Haven Bierkade",
+        "name": "Passantenhaven Bierkade",
         "phone": "+31 70 445 1869",
         "seamark:harbour:category": "marina",
-        "seamark:name": "Passanten Haven Bierkade",
+        "seamark:name": "Passantenhaven Bierkade",
         "seamark:type": "harbour",
         "website": "https://www.ooievaart.nl",
         "id": "way/1595417236"
@@ -462682,24 +462620,252 @@
         "coordinates": [
           [
             [
-              4.3193609,
-              52.0749323
+              4.3193754,
+              52.0749524
             ],
             [
-              4.3177853,
-              52.0742322
+              4.3177998,
+              52.0742523
             ],
             [
-              4.3178767,
-              52.0741483
+              4.3178074,
+              52.0742454
             ],
             [
-              4.3194617,
-              52.0748471
+              4.317932,
+              52.0741465
             ],
             [
-              4.3193609,
-              52.0749323
+              4.3194944,
+              52.0748506
+            ],
+            [
+              4.3193912,
+              52.0749389
+            ],
+            [
+              4.3193754,
+              52.0749524
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1595924214",
+      "properties": {
+        "description": "Pattani Fishing Port",
+        "landuse": "harbour",
+        "name": "Pattani Fishing Port",
+        "id": "way/1595924214"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.2569742,
+              6.8909966
+            ],
+            [
+              101.2567623,
+              6.8918087
+            ],
+            [
+              101.2566281,
+              6.8917768
+            ],
+            [
+              101.2568535,
+              6.8909699
+            ],
+            [
+              101.2569742,
+              6.8909966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1595984745",
+      "properties": {
+        "landuse": "harbour",
+        "id": "way/1595984745"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -60.0459994,
+              46.2292295
+            ],
+            [
+              -60.0461782,
+              46.2290425
+            ],
+            [
+              -60.046227,
+              46.2289258
+            ],
+            [
+              -60.0461416,
+              46.2288006
+            ],
+            [
+              -60.0462753,
+              46.2287038
+            ],
+            [
+              -60.0463128,
+              46.2286547
+            ],
+            [
+              -60.0464033,
+              46.2286453
+            ],
+            [
+              -60.0464942,
+              46.2285843
+            ],
+            [
+              -60.0465289,
+              46.2284992
+            ],
+            [
+              -60.046497,
+              46.228441
+            ],
+            [
+              -60.0462484,
+              46.2284181
+            ],
+            [
+              -60.0461867,
+              46.2284181
+            ],
+            [
+              -60.0460359,
+              46.2284474
+            ],
+            [
+              -60.0455814,
+              46.2287373
+            ],
+            [
+              -60.0452599,
+              46.2289423
+            ],
+            [
+              -60.0450788,
+              46.2290365
+            ],
+            [
+              -60.0447101,
+              46.2292169
+            ],
+            [
+              -60.044666,
+              46.2292354
+            ],
+            [
+              -60.0446931,
+              46.2292722
+            ],
+            [
+              -60.044741,
+              46.2293152
+            ],
+            [
+              -60.0446526,
+              46.2293477
+            ],
+            [
+              -60.044568,
+              46.229368
+            ],
+            [
+              -60.044493,
+              46.2293765
+            ],
+            [
+              -60.0444875,
+              46.2292763
+            ],
+            [
+              -60.0443763,
+              46.2292475
+            ],
+            [
+              -60.0442717,
+              46.2292401
+            ],
+            [
+              -60.0442234,
+              46.2292735
+            ],
+            [
+              -60.0441711,
+              46.2292697
+            ],
+            [
+              -60.0441018,
+              46.2292573
+            ],
+            [
+              -60.0437477,
+              46.2292594
+            ],
+            [
+              -60.0437285,
+              46.2293699
+            ],
+            [
+              -60.0437875,
+              46.2295685
+            ],
+            [
+              -60.0436876,
+              46.2298328
+            ],
+            [
+              -60.043991,
+              46.2298454
+            ],
+            [
+              -60.0444809,
+              46.2297934
+            ],
+            [
+              -60.0446638,
+              46.2297371
+            ],
+            [
+              -60.0448387,
+              46.2295909
+            ],
+            [
+              -60.0449708,
+              46.2295501
+            ],
+            [
+              -60.0450806,
+              46.2294447
+            ],
+            [
+              -60.0453895,
+              46.2292309
+            ],
+            [
+              -60.0458042,
+              46.2294882
+            ],
+            [
+              -60.0459994,
+              46.2292295
             ]
           ]
         ]
@@ -501623,7 +501789,7 @@
       "id": "node/1805200004",
       "properties": {
         "addr:city": "Berlin",
-        "addr:country": "Deutschland",
+        "addr:country": "DE",
         "addr:housenumber": "109-131",
         "addr:postcode": "13595",
         "addr:state": "Berlin",
