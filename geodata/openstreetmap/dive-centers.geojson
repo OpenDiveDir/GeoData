@@ -25087,11 +25087,16 @@
       "type": "Feature",
       "id": "way/629847179",
       "properties": {
+        "addr:city": "Tulsa",
+        "addr:country": "US",
         "addr:housenumber": "3916",
+        "addr:postcode": "74105",
+        "addr:state": "OK",
         "addr:street": "South Peoria Avenue East",
         "building": "retail",
         "name": "Poseidon Adventure",
         "shop": "scuba_diving",
+        "source": "INCOG",
         "id": "way/629847179"
       },
       "geometry": {
@@ -45384,7 +45389,14 @@
       "type": "Feature",
       "id": "node/918358261",
       "properties": {
+        "addr:city": "Berlin",
+        "addr:housenumber": "29",
+        "addr:postcode": "14059",
+        "addr:street": "Nehringstraße",
         "name": "Tauchtechnik Orcawal",
+        "opening_hours": "We 19:00-20:30; Sa 10:00-14:00",
+        "operator": "Dipl. Ing. Wolfgang Brückner",
+        "phone": "+49 151 280 477 45",
         "shop": "scuba_diving",
         "website": "https://www.orcawal-berlin.de/",
         "id": "node/918358261"
@@ -66281,8 +66293,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -13.6681042,
-          28.9190906
+          -13.6682566,
+          28.919191
         ]
       }
     },
